@@ -177,6 +177,15 @@ const TRUST = t.trust.map((x, i) => ({ i: TRUST_ICONS[i], b: x.b, s: x.s }));
   </div></section>
 )}
 
+{page.example && (
+  <section class="blk" style="padding-top:0;"><div class="wrap narrow">
+    <figure class="example">
+      <img src={page.example.src} alt={page.example.alt} width="280" height="280" loading="lazy" decoding="async" />
+      {page.example.caption && <figcaption>{page.example.caption}</figcaption>}
+    </figure>
+  </div></section>
+)}
+
 {page.whereToUse && (
   <section class="blk" style="padding-top:0;"><div class="wrap narrow">
     <h2>{t.section.whereToUse} {page.h1.replace(/ generator$/i, '').replace(/QR code/i, 'QR codes')}</h2>

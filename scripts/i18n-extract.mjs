@@ -45,7 +45,8 @@ export const STRUCTURAL_FIELDS = new Set(['slug', 'archetype', 'phase', 'build',
   'published', 'updated_iso', 'lastmod', 'cta_href', 'href', 'anchor', 'links', 'fg', 'bg', 'icon',
   'date', 'author', 'cover', 'readingTime', 'locale',
   'mode', 'note',            // tool.* — generator config and internal build notes
-  'dot', 'finder', 'seed']); // tools[].* — QR style tokens for the thumbnail
+  'dot', 'finder', 'seed',   // tools[].* — QR style tokens for the thumbnail
+  'src']);                  // example.src — asset path, not prose
 
 export function extractPage(page) {
   const out = {};
@@ -80,6 +81,11 @@ export function extractPage(page) {
     const keys = ['kicker', 'title', 'text', 'meta'].filter((k) => typeof page.featured[k] === 'string');
     if (keys.length) out.featured = Object.fromEntries(keys.map((k) => [k, page.featured[k]]));
   }
+  // example: { src, alt, caption } — src is an asset path
+  if (page.example && typeof page.example === 'object') {
+    const keys = ['alt', 'caption'].filter((k) => typeof page.example[k] === 'string');
+    if (keys.length) out.example = Object.fromEntries(keys.map((k) => [k, page.example[k]]));
+  }
   // sections: [{ h, p: [paragraphs], list?: [items] }] — the body copy of the
   // Learn articles and the About/Privacy pages. The bulk of the site's words.
   if (Array.isArray(page.sections)) {
@@ -109,6 +115,7 @@ export const TRANSLATABLE_KEYS = new Set([
   ...Object.values(OBJ_LIST_FIELDS).flat(),
   'howto', 'steps', 'featured', 'kicker', 'sections', 'h', 't', 'p', 'q', 'a',
   'list', 'callout', 'table', 'head', 'rows', 'name', 'text', 'cta', 'heading',
+  'example', 'alt', 'caption',
 ]);
 
 // Everything below is the CLI. Guarded so i18n-merge.mjs and i18n-coverage.mjs
