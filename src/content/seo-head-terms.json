@@ -55,6 +55,18 @@
       "msv": 9900,
       "note": "The ENGLISH form, same pattern as ID — this term is copy, not a translation, and stays English inside Traditional Chinese titles and H1s. The native form 'QR Code 產生器' is a secondary for meta and body only. NOTE the volume is modest next to ID (135,000) and DE (165,000) for a market that has a strong native term, and no per-locale KD was pulled; worth re-validating before investing further in zh-tw.",
       "source": "Owner-supplied 2026-08-03 (not from SEO-BRIEF 8.2, which has no Chinese entry)"
+    },
+    "it": {
+      "term": "crea qr code",
+      "msv": 8100,
+      "note": "Verb crea ≫ noun generatore di qr code (1,300). Money-page titles must keep the English 'QR code' token plus the verb Crea — never retarget to 'codice QR' (drops the 'code' token the guard test requires). Informal tu; Italy-local examples.",
+      "source": "SEO-BRIEF 8.2"
+    },
+    "fr": {
+      "term": "generateur de qr code",
+      "msv": 3600,
+      "note": "Write correct 'Générateur' (accent-insensitive match). Include noun + verb: 'créer un qr code' 2,900 and 'gratuit' 1,600 belong in meta/body. Do not lead money titles with only the verb. Formal vous; France-local examples.",
+      "source": "SEO-BRIEF 8.2"
     }
   },
 
