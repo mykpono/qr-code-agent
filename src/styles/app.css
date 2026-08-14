@@ -561,10 +561,12 @@ h2 { font: 700 28px var(--font-sans); margin: 0 0 20px; text-align: center; }
 .feat .meta { font: 500 11px var(--font-mono); color: var(--muted-2); }
 .feat .art { background: var(--preview); display: grid; place-items: center; padding: 30px; }
 .feat .art .stripe { width: 100%; height: 100%; min-height: 200px; border-radius: 14px; background: repeating-linear-gradient(45deg, #efe8f7, #efe8f7 8px, #f6f2fb 8px, #f6f2fb 16px); display: grid; place-items: center; font: 600 10px var(--font-mono); letter-spacing: .12em; color: #a99ad8; }
+.feat .art img { width: 100%; height: 100%; min-height: 200px; object-fit: cover; border-radius: 14px; }
 .arts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .art-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
 .art-card .thumb { height: 130px; background: var(--preview); display: grid; place-items: center; }
 .art-card .thumb .s { width: calc(100% - 32px); height: calc(100% - 32px); border-radius: 10px; background: repeating-linear-gradient(45deg, #efe8f7, #efe8f7 7px, #f6f2fb 7px, #f6f2fb 14px); display: grid; place-items: center; font: 600 9px var(--font-mono); letter-spacing: .1em; color: #a99ad8; }
+.art-card .thumb img { width: calc(100% - 32px); height: calc(100% - 32px); object-fit: cover; border-radius: 10px; }
 .art-card .c { padding: 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .art-card .k { font: 600 9px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--label-2); }
 .art-card h4 { font: 700 16px/1.25 var(--font-sans); margin: 0; }
@@ -703,6 +705,8 @@ details[open].qa .q span::after { content: "–"; }
 
 /* Article byline (learn/*). Reuses the prose column; no new visual language. */
 .art-byline { margin: 10px 0 0; font: 500 11px var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--label); }
+.art-cover { margin: 22px auto 0; max-width: 520px; }
+.art-cover img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--border); background: var(--preview); }
 .prose-sec h3 { margin: 22px 0 8px; font-size: 17px; text-align: left; }
 .prose-sec table { width: 100%; border-collapse: collapse; margin: 4px 0 16px; font: 400 14px var(--font-sans); }
 .prose-sec th, .prose-sec td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--border); color: var(--muted); vertical-align: top; }

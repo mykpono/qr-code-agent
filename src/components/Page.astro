@@ -61,6 +61,11 @@ const TRUST = t.trust.map((x, i) => ({ i: TRUST_ICONS[i], b: x.b, s: x.s }));
       {article && (
         <p class="art-byline">{[page.reading, page.updated && `${t.section.updatedPrefix} ${page.updated}`].filter(Boolean).join(' · ')}</p>
       )}
+      {article && page.cover && (
+        <figure class="art-cover">
+          <img src={page.cover} alt={page.h1} width="1200" height="900" />
+        </figure>
+      )}
     </>
   )}
 </div>
@@ -80,7 +85,9 @@ const TRUST = t.trust.map((x, i) => ({ i: TRUST_ICONS[i], b: x.b, s: x.s }));
           <p>{page.featured.text}</p>
           <span class="meta">{page.featured.meta}</span>
         </div>
-        <div class="art"><div class="stripe">{t.section.articleCover}</div></div>
+        <div class="art">{page.featured.cover
+          ? <img src={page.featured.cover} alt={page.featured.title} width="1200" height="900" />
+          : <div class="stripe">{t.section.articleCover}</div>}</div>
       </div>
     )}
     {page.articles && (
@@ -91,7 +98,9 @@ const TRUST = t.trust.map((x, i) => ({ i: TRUST_ICONS[i], b: x.b, s: x.s }));
             const Tag = art.href ? 'a' : 'div';
             return (
               <Tag class="art-card" href={art.href ? L(art.href) : undefined}>
-                <div class="thumb"><div class="s">{t.section.cover}</div></div>
+                <div class="thumb">{art.cover
+                  ? <img src={art.cover} alt={art.title} width="1200" height="675" loading="lazy" />
+                  : <div class="s">{t.section.cover}</div>}</div>
                 <div class="c"><span class="k">{art.cat}</span><h4>{art.title}</h4><p>{art.text}</p><span class="meta">{art.meta}</span></div>
               </Tag>
             );

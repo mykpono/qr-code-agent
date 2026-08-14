@@ -35,7 +35,7 @@ const OBJ_LIST_FIELDS = {
   faq: ['q', 'a'],
   scenarios: ['h', 't'],
   tools: ['name', 'tag', 'text', 'cta'],       // href/colors stay English
-  articles: ['cat', 'title', 'text', 'meta'],  // href stays English
+  articles: ['cat', 'title', 'text', 'meta'],  // href/cover stay English
   directory: ['heading'],                      // anchor/links stay English
 };
 

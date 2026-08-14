@@ -173,6 +173,24 @@ check('no one-word "QRCodeAgent" in page copy', oneWord.length === 0,
 check('OG preview card is served', existsSync(join(DIST, 'assets', 'og.png')),
   'dist/assets/og.png — run `npm run og` and commit it');
 
+// Learn covers are committed PNGs from scripts/gen-learn-covers.mjs (real encoder,
+// never an AI matrix). If pages.json points at one that was not copied into dist,
+// the hub card and article hero 404 while the stripe fallback is skipped.
+{
+  const pagesJson = JSON.parse(readFileSync('src/content/pages.json', 'utf8'));
+  const covers = [];
+  const walkCovers = (node) => {
+    if (!node || typeof node !== 'object') return;
+    if (Array.isArray(node)) { node.forEach(walkCovers); return; }
+    if (typeof node.cover === 'string') covers.push(node.cover);
+    for (const v of Object.values(node)) walkCovers(v);
+  };
+  walkCovers(pagesJson);
+  const missing = covers.filter((p) => !existsSync(join(DIST, p.replace(/^\//, ''))));
+  check('Learn cover assets are served', missing.length === 0,
+    missing.slice(0, 5).join(', ') || `${covers.length} cover(s)`);
+}
+
 // --- generated files match the page set ------------------------------------
 const sitemap = readFileSync(join(DIST, 'sitemap.xml'), 'utf8');
 const smUrls = new Set([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)]

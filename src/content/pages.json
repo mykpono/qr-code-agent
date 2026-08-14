@@ -3734,7 +3734,8 @@
           "title": "How to use QR codes in a coffee shop",
           "text": "Menu, guest WiFi and loyalty — where each code goes on the counter, the cup and the window.",
           "meta": "8 min read",
-          "href": "/learn/coffee-shop-qr-code-guide"
+          "href": "/learn/coffee-shop-qr-code-guide",
+          "cover": "/assets/learn/coffee-shop-qr-code-guide-thumb.png"
         },
         {
           "cat": "Basics",
@@ -3776,7 +3777,8 @@
           "title": "Add a logo without breaking your QR code",
           "text": "Error correction, safe logo size, and contrast — keep it scannable and on-brand.",
           "meta": "5 min read",
-          "href": "/learn/add-logo-without-breaking-qr-code"
+          "href": "/learn/add-logo-without-breaking-qr-code",
+          "cover": "/assets/learn/add-logo-without-breaking-qr-code-thumb.png"
         },
         {
           "cat": "Basics",
@@ -4202,6 +4204,7 @@
       "title": "How to Use QR Codes in a Coffee Shop",
       "meta": "The three QR codes a cafe actually needs — menu, WiFi and loyalty — where to place each on the counter or cup, and how to keep them scanning.",
       "h1": "How to use QR codes in a coffee shop",
+      "cover": "/assets/learn/coffee-shop-qr-code-guide-feature.png",
       "subhead": "Three codes, a counter, and a paper cup: where each one goes and the print details that decide whether a customer scans before their coffee is ready.",
       "sections": [
         {
@@ -4395,6 +4398,7 @@
       "title": "How to add a logo without breaking your QR code",
       "meta": "A centre logo works only because of error correction. How much of the code you can safely cover, where the logo must sit, and what to test before printing.",
       "h1": "How to add a logo without breaking your QR code",
+      "cover": "/assets/learn/add-logo-without-breaking-qr-code-feature.png",
       "subhead": "A centre logo is possible because QR codes are built to survive damage — but only up to a point, and only if you cover the right part.",
       "sections": [
         {
