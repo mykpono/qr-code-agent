@@ -1329,6 +1329,12 @@
       ],
       "articles": [
         {
+          "cat": "Nach Branche",
+          "title": "So nutzen Sie QR-Codes im Café",
+          "text": "Speisekarte, Gäste-WLAN und Treue — wo jeder Code auf Tresen, Becher und Schaufenster hingehört.",
+          "meta": "8 Min. Lesezeit"
+        },
+        {
           "cat": "Grundlagen",
           "title": "QR-Code oder Barcode: Der wirkliche Unterschied",
           "text": "Verweis gegen Inhalt — und was GS1 Sunrise 2027 für Verpackungen ändert.",
@@ -3541,7 +3547,7 @@
           },
           {
             "name": "Kontrastwarnung prüfen",
-            "text": "Die Vorschau zeigt eine Warnung, wenn der Kontrast zu niedrig ist. Anpassen, bis \u201EScannbar\u201C erscheint."
+            "text": "Die Vorschau zeigt eine Warnung, wenn der Kontrast zu niedrig ist. Anpassen, bis „Scannbar“ erscheint."
           },
           {
             "name": "Herunterladen",
@@ -4776,6 +4782,171 @@
         {
           "q": "Kann mein Telefon einen normalen Ladenbarcode scannen?",
           "a": "Meist nur mit einer App. Handykameras erkennen QR-Codes ohne Zusatz, eindimensionale Handelsbarcodes brauchen in der Regel eine eigene Scan-App, und selbst dann nennt Ihnen das Telefon nur die Nummer, sofern die App sie nicht in einer Produktdatenbank nachschlägt."
+        }
+      ]
+    },
+    "learn/coffee-shop-qr-code-guide": {
+      "title": "QR-Codes im Café nutzen: Speisekarte, WLAN, Treue",
+      "meta": "Die drei QR-Codes, die ein Café wirklich braucht — Speisekarte, WLAN und Treue —, wo jeder auf Tresen oder Becher hingehört und wie sie scannen.",
+      "h1": "So nutzen Sie QR-Codes im Café",
+      "subhead": "Drei Codes, ein Tresen und ein Pappbecher: wo jeder hingehört und die Druckdetails, die entscheiden, ob ein Gast scannt, bevor der Kaffee fertig ist.",
+      "cat": "Nach Branche",
+      "updated": "August 2026",
+      "reading": "8 Min. Lesezeit",
+      "faq": [
+        {
+          "q": "Wie viele QR-Codes braucht ein Café?",
+          "a": "Zwei oder drei: Speisekarte und Gäste-WLAN immer; Treue oder ein Bewertungs-Code, wenn Sie eines davon führen. Speisekarte und WLAN auf die Tresenkarte, Treue auf den Becher, die Bewertung auf die Becherhülle oder den Kassenbon."
+        },
+        {
+          "q": "Welche Größe passt auf einen Kaffeebecher oder eine Becherhülle?",
+          "a": "2,5 cm ist die Untergrenze; ein Becher ist gewölbt, deshalb scannt 3 cm auf einer flachen Druckfläche zuverlässiger. Lassen Sie eine Ruhezone von vier Modulen frei und wickeln Sie das Muster nicht um die Becherwand."
+        },
+        {
+          "q": "Kann ich meine Speisekarte ändern, ohne die Becher neu zu drucken?",
+          "a": "Ja, wenn der Code auf eine Adresse verweist, die Sie kontrollieren. Bearbeiten Sie die Seite oder ersetzen Sie das PDF unter derselben URL — jede gedruckte Becherhülle funktioniert weiter."
+        },
+        {
+          "q": "Ist ein WLAN-QR-Code für ein Café sicher?",
+          "a": "Nutzen Sie ihn nur für ein Gästenetz. Das Passwort steht als lesbarer Text im Muster, sodass jede Person, die den Code fotografiert, es auslesen kann."
+        },
+        {
+          "q": "Laufen QR-Codes auf Bechern ab?",
+          "a": "Ein statischer Code läuft nie ab und hat kein Abo. Er funktioniert, solange die Seite, auf die er zeigt, unter derselben Adresse existiert."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Die drei Codes, die sich wirklich lohnen",
+          "p": [
+            "Ein Café braucht am ersten Tag zwei Codes und einen dritten, wenn Sie ein Treue- oder Nachbestellungsprogramm führen. Der Speisekarten-Code ist für die Schlange und das Schaufenster. Der Gäste-WLAN-Code ist für die, die sich setzen. Treue — oder ein einfacher Nachbestell-Link — gehört auf den Becher, der mit dem Gast mitgeht. Ein Google-Bewertungs-Code ist optional und gehört auf die Becherhülle oder den Kassenbon, niemals an die Tür.",
+            "Das ist ein engeres Set als in einem vollständigen Restaurant, und es sollte eng bleiben. Auf einem Tresen stehen ohnehin schon die Kasse, die Gebäckvitrine, das Trinkgeldglas und ein Wald von Stickern. Zusätzliche Codes konkurrieren miteinander und mit dem Getränk. Wenn ein Gast nicht erkennt, welches Quadrat zu scannen ist, bevor der Name aufgerufen wird, wird keines gescannt.",
+            "Drucken Sie alle drei in denselben Farben und mit demselben Punktstil, damit sie wie ein Teil des Cafés wirken, nicht wie drei verschiedene Apps. Die Beschriftung unter jedem Code leistet die Arbeit, die das Muster nicht kann: schreiben Sie Speisekarte, Gäste-WLAN oder Stempelkarte in Worten, die aus der Schlange lesbar sind."
+          ],
+          "list": [
+            "Speisekarte — Tresenkarte, Schaufenster, die Seite der Gebäckvitrine, Take-away-Tüte.",
+            "Gäste-WLAN — dieselbe Tresenkarte, ein kleiner Aufsteller auf jedem Tisch, die Kassenverkleidung.",
+            "Treue oder Nachbestellung — Becherhülle oder Becherwand; Instagram, wenn Sie keine Karte führen.",
+            "Google-Bewertung — Becherhülle, Kassenbon oder die Tüte. Niemals der Eingang."
+          ]
+        },
+        {
+          "h": "Verweisen Sie den Speisekarten-Code auf eine Adresse, die Ihnen gehört",
+          "p": [
+            "Bei einem statischen QR-Code steckt das Ziel fest im gedruckten Quadrat. Sie können es später nicht bearbeiten — genau das ist der Sinn: kein Abo, nichts, das abläuft — und genau das ist auch die Falle. Codieren Sie eine Adresse, die Ihnen gehört, meist yourdomain.com/menu, und ändern Sie die Seite dahinter, wann immer sich die Spezialitäten ändern. Codieren Sie eine Google-Drive-Vorschau, einen Dropbox-Freigabelink oder den Canva-Link dieser Woche, und Sie drucken jeden Becher und jede Tresenkarte neu, sobald diese URL stirbt.",
+            "Die Dateinamen-Regel ist die, die Cafés tatsächlich brechen. Liegt die Speisekarte als PDF unter yourdomain.com/menu.pdf, funktionieren nach dem Hochladen eines neuen PDFs unter exakt diesem Namen weiterhin alle gedruckten Quadrate. Benennen Sie sie in menu-august.pdf um, sind Tresenkarte, Fensteraufkleber und die Becherhüllen der letzten Woche auf einen Schlag tot. Saisonale Getränke, Hafermilch-Preise und ausverkaufte Gebäckstücke sind Inhaltsänderungen. Sie sind keine neuen Codes.",
+            "Ein Café aktualisiert schneller als ein Restaurant. Das spricht für eine Webseite, die Sie in fünf Minuten bearbeiten — nicht für jeden Freitag einen neuen QR-Code. Der Code ist die Adresse. Die Seite ist die Speisekarte."
+          ],
+          "callout": "Wenn Sie sich nur eines merken: Codieren Sie eine Adresse, die Sie kontrollieren, und ändern Sie, was unter dieser Adresse liegt. Jeder Nachdruck, den ein Café je bezahlt, geht darauf zurück, dass etwas Temporäres codiert wurde."
+        },
+        {
+          "h": "Wo jeder Code hingehört",
+          "p": [
+            "Platzierung ist eine Funktion der Scan-Distanz, nicht der leeren Wandfläche. Ein Gast am Tresen hält das Handy 25–30 cm von einem stehenden Aufsteller entfernt. Jemand auf dem Gehweg steht 1,5–2 m vor dem Schaufenster. Ein Becher in der Hand ist noch näher, aber die Fläche ist gewölbt — die Druckfläche muss also flacher und etwas größer sein als derselbe Code auf einer Karte.",
+            "Setzen Sie Speisekarten- und WLAN-Code gemeinsam und beschriftet auf eine Tresenkarte. Setzen Sie Treue auf den Becher, wo sie den Besuch überdauert. Halten Sie den Bewertungs-Code von der Tür fern — an der Tür hat das Getränk noch nicht stattgefunden."
+          ],
+          "table": {
+            "head": [
+              "Platzierung",
+              "Wofür sie gedacht ist",
+              "Scan-Distanz",
+              "Mindestgröße im Druck"
+            ],
+            "rows": [
+              [
+                "Tresenkarte",
+                "Speisekarte + Gäste-WLAN, in der Schlange",
+                "25–30 cm",
+                "2,5 cm (1 in); 3–4 cm sind sicherer"
+              ],
+              [
+                "Aufkleber an Fenster oder Tür",
+                "Vorschau auf die Speisekarte für Passanten",
+                "1,5–2 m",
+                "15–20 cm"
+              ],
+              [
+                "Becherhülle, flache Druckfläche",
+                "Treue, Nachbestellung oder Instagram",
+                "20–30 cm",
+                "3 cm; Becher sind gewölbt, also größer als auf einer Karte"
+              ],
+              [
+                "Becherwand (Direktdruck)",
+                "Treue oder Bewertung, nach der Abholung",
+                "20–30 cm",
+                "3 cm auf der am wenigsten gewölbten Fläche"
+              ],
+              [
+                "Kassenbon oder Tüten-Sticker",
+                "Google-Bewertung, nach dem Getränk",
+                "25–30 cm",
+                "2–2,5 cm"
+              ],
+              [
+                "Kundenstopper auf dem Gehweg",
+                "Speisekarte, aus wenigen Schritten Entfernung",
+                "1–1,5 m",
+                "10–15 cm"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Druckgröße, Ruhezone und Haltbarkeit",
+          "p": [
+            "Betrachten Sie 2,5 cm als Untergrenze für alles, was ein Gast in die Hand nimmt, und 3 cm für alles auf einem Becher. Unterhalb von etwa 2 cm beginnen ältere Handykameras zu versagen, und die Café-Beleuchtung — Hängeleuchten, Blendung vom Fenster, ein dunkler Ecktisch — macht das schlimmer. Ein zu großer Code bringt beim Scannen keinerlei Nachteil.",
+            "Jeder Code braucht eine Ruhezone von vier Modulen freier Fläche auf allen vier Seiten. Bei einem 3-cm-Code sind das etwa 4–5 mm leerer Rand. Becherhüllen und Becherdrucke sind die Stellen, an denen das beschnitten wird: ein umlaufendes Logo oder ein Sortenname, der ins Quadrat läuft, scannt im Studio und versagt in der Schlange. Halten Sie den Rand frei.",
+            "Becher sind eine andere Fläche als Karten. Ein Pappbecher ist gewölbt, deshalb verzerrt ein um die Wand gedruckter Code die Module. Drucken Sie, wenn möglich, auf die Becherhülle, auf eine flache Fläche oder auf die am wenigsten gewölbte Seite — und etwas größer. Drucken Sie keinen 2,5-cm-Code auf eine dünne Wand und erwarten Sie nicht, dass er sich wie eine Tresenkarte verhält.",
+            "Versehen Sie Tresenkarten mit matter Laminierung, nicht mit Glanz. Glanz wirft das Licht der Hängeleuchte zurück in die Kamera. Unbeschichteter Karton saugt Espresso auf, und die fleckige Ecke verliert Daten. Fehlerkorrektur Q (rund 25 % Wiederherstellung) oder H (rund 30 %) verschafft Toleranz gegenüber Abnutzung und einem Logo in der Mitte; wenn ein Logo dabei ist, sind Q oder H nicht optional. Schicken Sie der Druckerei SVG statt PNG, wann immer sie es annimmt — Vektoren bleiben auf dem Fensteraufkleber scharf, wo ein hochskaliertes PNG zu weichen grauen Kanten zerfließt."
+          ]
+        },
+        {
+          "h": "Gäste-WLAN, richtig gemacht",
+          "p": [
+            "Ein WLAN-QR-Code speichert Netzwerknamen und Passwort als Klartext im Muster. Jede Person mit einer Decoder-App kann ihn auslesen. Drucken Sie ihn nur für ein Gästenetz, das von Kasse, Backoffice und Geräten des Personals getrennt ist. Von dieser Einschränkung abgesehen ist es der wertvollste Code im Café: Gäste verbinden sich, ohne zu fragen, und die Baristas hören auf, vierzigmal pro Schicht ein Passwort aufzusagen.",
+            "Ein Wechsel des Gäste-Passworts bedeutet, den Code neu zu drucken. Die meisten Cafés wählen ein stabiles Gäste-Passwort, ändern es ein- bis zweimal im Jahr und drucken dann gleich eine frische Charge Tresenkarten. Der längere Text für die Gastronomie — versteckte SSIDs, Captive Portals, WPA2 versus WPA3 — steht im Gäste-WLAN-Guide für Cafés und Hotels. Nutzen Sie den, wenn die Netzwerkeinrichtung der schwierige Teil ist; diese Seite handelt davon, wo das Quadrat neben der Speisekarte sitzt."
+          ],
+          "callout": "Behandeln Sie einen gedruckten WLAN-Code genau so, wie Sie das Passwort auf einer Tafel behandeln würden — denn genau das ist er. Nur das Gästenetz."
+        },
+        {
+          "h": "Treue ohne App",
+          "p": [
+            "Der Becher ist die einzige Fläche, die mit dem Gast mitgeht — deshalb gehört Treue dorthin und nicht auf den Tresen. Richten Sie den Code auf eine Seite, die Sie kontrollieren: eine einfache Stempelkarten-Seite, einen Nachbestell-Link oder ein Anmeldeformular, das keine App-Installation verlangt, bevor der Kaffee kalt ist. Ein Umweg über den App Store in der Türschwelle einer 90-Sekunden-Abholung ist der Grund, warum solche Codes ungescannt bleiben.",
+            "Wenn Sie kein Treueprogramm führen, kann dasselbe Quadrat Ihr Instagram oder eine Link-in-Bio-Seite öffnen. Ein Ziel. Eine Becherhülle ist zu klein für eine Reihe Social-Icons. Instagram ist die übliche Wahl im Café, weil der Besuch visuell ist; ein zweiter Code für ein zweites Netzwerk ist fast nie die Tinte wert.",
+            "Dieselbe Adressregel gilt. Wenn sich das Treueprogramm ändert, bearbeiten Sie die Seite. Drucken Sie keine neue Becherhüllen-Auflage, nur weil sich der Kampagnenname geändert hat. Und codieren Sie keine Treue-URL eines Drittanbieters, die Sie nicht halten können — wenn dieser Anbieter schließt oder die Seite hinter eine Bezahlschranke stellt, wird jeder Becher im Umlauf zu einem 404."
+          ]
+        },
+        {
+          "h": "Bewertungen: auf der Becherhülle oder dem Kassenbon fragen, nicht an der Tür",
+          "p": [
+            "Ein Bewertungs-Code steht und fällt mit dem Timing. An der Tür hat der Gast das Getränk noch nicht. Auf der Becherhülle oder dem Kassenbon, wenn der Flat White in der Hand ist oder die Tüte geht, ist die Bitte kurz und das Handy ohnehin schon draußen. Nur dort gehört sie hin.",
+            "Der Code öffnet Ihren öffentlichen Eintrag im Google-Unternehmensprofil. Er sendet keine Bewertung ab, er weiß nicht, wer gescannt hat, und er kann nichts filtern — er erspart jemandem, Ihren Namen bei Google einzutippen. Beschriften Sie ihn in einer Zeile: „Hat es geschmeckt? Hinterlassen Sie eine Bewertung.“ Bieten Sie kein Gebäck im Tausch an; Google verbietet das Filtern von Bewertungen und Anreize dafür, und Einträge werden dafür tatsächlich abgestraft."
+          ]
+        },
+        {
+          "h": "Testen Sie vom Tresen aus, bevor Sie eine Auflage drucken",
+          "p": [
+            "Testen Sie den gedruckten Andruck, nicht die Datei auf Ihrem Bildschirm. Ein Code, der vom Laptop scannt, kann auf einer gewölbten Becherhülle unter dem Fenster um 8 Uhr versagen — und das merken Sie erst, wenn tausend Becher schon im Müll sind.",
+            "Stellen Sie sich dorthin, wo der Gast steht — in der Schlange, am Tisch, auf dem Gehweg vor dem Schaufenster. Nutzen Sie das Licht, in dem Sie tatsächlich servieren, einschließlich der morgendlichen Blendung. Halten Sie das Handy so, wie ein Gast es tun würde: schräg, nicht flach im Studio.",
+            "Nutzen Sie zwei Handys: ein aktuelles Modell und eines, das mindestens drei Jahre alt ist. Neue Kameras verzeihen Codes, an denen ältere scheitern. Zögert das alte Handy länger als ein bis zwei Sekunden, drucken Sie größer oder lassen Sie das Logo weg — und testen Sie erneut. Öffnen Sie das Ziel über Mobilfunk mit ausgeschaltetem WLAN und prüfen Sie, dass es keine Anmeldesperre ist und kein PDF, das in unleserlich kleiner Schrift aufgeht.",
+            "Halten Sie eine gedruckte Speisekarte am Tresen bereit und bieten Sie sie an, ohne gefragt zu werden. Manche Gäste haben kein Smartphone, kein Datenvolumen, einen leeren Akku oder eine Sehschwäche. Ein QR-Code ist die bequeme Option, niemals die einzige — und rein digitale Speisekarten wurden unter Barrierefreiheitsregeln in den USA, der EU und Großbritannien bereits angegriffen. Ein Dutzend Papierspeisekarten hinter der Kasse ist die günstige Antwort."
+          ],
+          "list": [
+            "Von der Schlange und von einem Tisch scannen, aus echter Distanz, im Licht des Service.",
+            "Ein neues Handy und ein mindestens drei Jahre altes Gerät testen.",
+            "Die Becherhülle oder den Becher auf einer echten Wölbung testen, nicht auf einem flachen Ausdruck.",
+            "Das Ziel über Mobilfunk öffnen, mit ausgeschaltetem WLAN.",
+            "Eine Papierspeisekarte bereithalten, damit das Scannen optional bleibt."
+          ]
+        },
+        {
+          "h": "Was ein statischer Code nicht kann",
+          "p": [
+            "Bei einem statischen QR-Code steckt das Ziel im Muster, er braucht daher keinen Server und läuft nie ab. Er lässt sich nach dem Download auch nicht mehr bearbeiten, und er kann keine Scans zählen. Es gibt kein Dashboard, weil nichts zurückmeldet — weder an uns noch an Sie.",
+            "Keine der beiden Grenzen stört, wenn Sie es wie oben beschrieben aufsetzen. Die Bearbeitbarkeit lösen Sie, indem Sie auf eine Adresse verweisen, die Sie kontrollieren. Scan-Zahlen liefert Ihnen, falls gewünscht, die Analyse der Seite, die der Code öffnet — Ihre Speisekarten-Seite weiß bereits, wie viele mobile Besuche sie erhalten hat.",
+            "Im Gegenzug bekommen Sie einen Code ohne Abo dahinter. Ein dynamischer Code läuft über den Weiterleitungsdienst eines Drittanbieters — das Quadrat in Ihrem Fenster funktioniert also nicht mehr, wenn dieses Unternehmen schließt, die Preise erhöht oder Ihre Testphase beendet. Ein statischer Code hat keine solche Abhängigkeit. Erstellen Sie den Speisekarten-Code im Speisekarten-Tool; er ist kostenlos, ohne Konto und ohne Wasserzeichen."
+          ]
         }
       ]
     }

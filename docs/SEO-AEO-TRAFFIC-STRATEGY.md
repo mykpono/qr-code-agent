@@ -51,16 +51,11 @@ You have 11 locales configured but only **3 in the live sitemap** (EN, DE, ES). 
 
 Ship locales in this order: **DE → ID → PT-BR → JA → PL**. That's 47 pages × 8 more locales ≈ **376 new indexable URLs** on a domain you already own — without writing new English content.
 
-### 2. Finish the taxonomy gaps (~8–10 pages)
+### 2. Finish the taxonomy gaps — **do not** (D-023, 2026-08-14)
 
-Still missing from your SEO brief:
-
-- `svg-qr-code-generator` / `colored-qr-code-generator` (real differentiators)
-- `google-maps-qr-code`, `paypal-qr-code` (competitors rank on type pages like this)
-- Industry pages: `bars`, `coffee-shops`, `gyms`, `salons-spas`, `nonprofits`, `food-trucks`
-- Use cases: `promotions`, `flyers-posters`, `table-tents`
-
-Each page should have genuinely unique copy in the benefits/FAQ blocks — not template swaps.
+Superseded. Highest leftover is `/google-maps-qr-code` at 110 MSV, and each new page now has a
+6-locale translation tax. Revisit only if the Week-9 GSC gate shows English URLs indexing and
+ranking. Industry Learn guides may still ship; they must not pull an ICP hub with them.
 
 ### 3. Comparison & decision content (AEO gold)
 

@@ -102,7 +102,12 @@ The ten articles were never listed in this document. They are the site's deepest
 
 ---
 
-## Planned, not built — 13 pages
+## Planned, not built — 13 pages · **deferred (D-023)**
+
+Do **not** build these until the Week-9 GSC gate in `TRAFFIC-IMPLEMENTATION-PLAN.md` §9 shows
+English URLs indexing and ranking. Highest leftover is `/google-maps-qr-code` at **110 MSV**;
+each new English page now costs a 6-locale translation (en, de, es, id, pt-br, zh-tw). Industry
+hubs stay unbuilt even when a Learn guide ships — the guide links to existing type pages instead.
 
 Ranked by **Opportunity Score = MSV ÷ KD**. Rows without validated data cannot be scored and are
 listed after; that is a gap in the research, not evidence of low value.

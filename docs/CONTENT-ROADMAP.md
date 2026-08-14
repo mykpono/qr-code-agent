@@ -10,22 +10,20 @@ Editorial / SEO content ideas and their status. This file is the home for **cont
 **Discipline (same as FINAL-TAXONOMY):** a blank MSV/KD means *not measured*, not zero. Do not
 invent volume figures. Validate a `primary` keyword in Semrush (US) before committing to write.
 
-Last updated 2026-07-21.
+Last updated 2026-08-14.
 
 ---
 
 ## In progress
 
 ### #1 — "Why [vertical] should use QR codes" (Learn article template)
-**Status: brief written** → `docs/BRIEF-vertical-qr-guide.md`
-Intent: informational / top-of-funnel. Reusable `article` template that pairs an editorial
-guide with each ICP hub — replicating the proven `/qr-codes-for-restaurants` +
-`/learn/restaurant-qr-code-guide` pairing for verticals that have a preset/hub but no guide
-(coffee shops, salons & spas, gyms, food trucks, nonprofits, retail, real estate, hotels).
-SEO purpose: topical authority + internal links into money pages + AI-citation surface — **not**
-a head-term play (the restaurant guide carries `msv: null`). First three to validate & write:
-coffee shops, salons & spas, gyms. See the brief for the full section skeleton, JSON shape,
-internal-linking map, and voice checklist.
+**Status: coffee shop shipping** → `/learn/coffee-shop-qr-code-guide` · brief `docs/BRIEF-vertical-qr-guide.md`
+Intent: informational / top-of-funnel. Reusable `article` template. **Do not pair with a new
+ICP hub** (D-023): leftover taxonomy pages are deferred until the Week-9 GSC gate. The coffee
+shop guide links to existing type pages (`/menu-qr-code`, `/wifi-qr-code`, `/google-review-qr-code`,
+`/instagram-qr-code`) and the WiFi hospitality article. Next candidates after coffee: salons &
+spas, gyms — still `msv: null`, still no hub. See the brief for the section skeleton and voice
+checklist.
 
 ---
 
