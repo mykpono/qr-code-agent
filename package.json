@@ -18,7 +18,8 @@
     "logo": "node scripts/gen-logo.mjs",
     "learn-covers": "node scripts/gen-learn-covers.mjs",
     "gsc:submit": "node scripts/gsc-submit.mjs",
-    "indexnow:submit": "node scripts/indexnow-submit.mjs"
+    "indexnow:submit": "node scripts/indexnow-submit.mjs",
+    "examples": "node scripts/gen-examples.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^3.6.0",

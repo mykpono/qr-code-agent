@@ -13,20 +13,33 @@ Axes: **type** (QR data type) · **feature** (differentiator) · **industry** (I
 
 | | Count |
 |---|---:|
-| **Built and live** | **47** |
-| Planned, not built | 13 |
-| Total if everything ships | 60 |
+| **Built** (`src/content/pages.json`) | **57** |
+| Planned, not built | 7 |
+| Total if everything ships | 64 |
 
-Three locales are live in production: English, German and Spanish. Both bundles cover all 47 pages
-(D-007 — a locale ships only when every page is translated), so the build is **47 × 3 = 141 pages**.
-The native-review-before-merge requirement was dropped on 2026-07-21 (CLAUDE.md rule 9); the
-all-or-nothing completeness rule still holds.
+Live locales today: **en, de, es, id, pt-br, zh-tw, it, fr** (8). D-007 still holds — a locale ships only
+when every page is translated — so the build is **57 × 8 = 456 URLs**. `pages.json` is
+authoritative for what exists; this file is authoritative for what was *planned* and why.
+
+Reconciled 2026-08-14: `/svg-qr-code-generator` and `/colored-qr-code-generator` were already
+in `pages.json` (this table had gone stale). Batch 1 then shipped `/google-maps-qr-code`,
+`/qr-codes-for-reviews` (thin hub — does not target `google review qr code`),
+`/qr-codes-for-flyers-posters`, and `/qr-codes-for-table-tents` (D-024 owner override of D-023).
 
 ---
 
-## Built — 47 pages ✅
+## Built — see `pages.json` for the live 57
 
-### Home, feature, type (21)
+The table below was a 2026-07-21 snapshot of 47 pages and was not fully backfilled when
+articles, extra industry hubs, SVG/colored feature pages, and the 2026-08-14 batch landed.
+**Do not treat the row count here as current.** Dump from source:
+
+```bash
+node -e "const p=require('./src/content/pages.json');
+p.pages.forEach(x=>console.log(('/'+(x.slug||'')).padEnd(42), x.archetype.padEnd(9), x.msv??'—', x.kd??'—'))"
+```
+
+### Home, feature, type (snapshot)
 
 | URL | Archetype | Validated primary | MSV | KD | Priority |
 |---|---|---|---:|---:|:-:|
@@ -102,27 +115,18 @@ The ten articles were never listed in this document. They are the site's deepest
 
 ---
 
-## Planned, not built — 13 pages · **deferred (D-023)**
+## Planned, not built — 7 pages
 
-Do **not** build these until the Week-9 GSC gate in `TRAFFIC-IMPLEMENTATION-PLAN.md` §9 shows
-English URLs indexing and ranking. Highest leftover is `/google-maps-qr-code` at **110 MSV**;
-each new English page now costs a 6-locale translation (en, de, es, id, pt-br, zh-tw). Industry
-hubs stay unbuilt even when a Learn guide ships — the guide links to existing type pages instead.
-
-Ranked by **Opportunity Score = MSV ÷ KD**. Rows without validated data cannot be scored and are
-listed after; that is a gap in the research, not evidence of low value.
+D-024 (2026-08-14) overrode D-023 for the scored unique-intent leftovers. Batch 1 shipped
+Maps / reviews-hub / flyers / table-tents. SVG and colored feature pages were already in
+`pages.json`. Remaining rows are unvalidated industry hubs plus promotions — ship only as
+ICP hubs that link down to existing type pages, not as keyword plays (SEO-BRIEF §5.3).
 
 | URL | Archetype | Validated primary | MSV | KD | Score | Note |
 |---|---|---|---:|---:|---:|---|
-| `/google-maps-qr-code` | type | google maps qr code | 110 | 19 | **5.8** | URL mode is sufficient |
-| `/svg-qr-code-generator` | feature | svg qr code generator | 260 | 71 | 3.7 | SVG export already ships |
-| `/qr-codes-for-reviews` | usecase | qr code for reviews | 110 | 50 | 2.2 | overlaps `/google-review-qr-code` — check cannibalization first |
-| `/colored-qr-code-generator` | feature | colored qr code | 170 | 82 | 2.1 | high KD |
-| `/qr-codes-for-flyers-posters` | usecase | qr code for flyers | 20 | 0 | — | KD 0 |
-| `/qr-codes-for-table-tents` | usecase | qr code table tent | 10 | 0 | — | KD 0 |
-| `/qr-codes-for-bars` | industry | qr code for bars | 0 | 0 | — | no measured volume |
 | `/qr-codes-for-promotions` | usecase | qr code for promotions | 0 | — | — | no measured volume |
-| `/qr-codes-for-coffee-shops` | industry | — | — | — | — | not validated |
+| `/qr-codes-for-bars` | industry | qr code for bars | 0 | 0 | — | no measured volume |
+| `/qr-codes-for-coffee-shops` | industry | — | — | — | — | not validated · Learn guide already ships |
 | `/qr-codes-for-gyms` | industry | — | — | — | — | not validated |
 | `/qr-codes-for-salons-spas` | industry | — | — | — | — | not validated |
 | `/qr-codes-for-nonprofits` | industry | — | — | — | — | not validated |
@@ -132,17 +136,15 @@ The six unvalidated industry hubs all have matching **generator presets already 
 Coffee shop, Gym, Salon & spa, Nonprofit, Food truck in the Industry template rail), so the
 product side exists; only the page does not.
 
-`/email-qr-code` was the highest-scoring gap and the only one that needed engineering — a `mailto:`
-payload builder. **It shipped 2026-07-21** (email mode with optional percent-encoded subject/body,
-en/de/es) and moved to the built table above. `/google-maps-qr-code` now tops the list, and unlike
-email it needs no new mode: URL mode is sufficient.
+`/qr-codes-for-reviews` shipped as a **thin hub** (SEO-BRIEF §5.6): it does not target
+`google review qr code`. That head term stays on `/google-review-qr-code`.
 
 ---
 
 ## Localization
 
-**47 built pages × 11 locales = 517 URLs** at full rollout (the older "48 × 11 = 528" figure
-counted pages that were never built and omitted the ten articles).
+**57 built pages × 11 locales = 627 URLs** at full rollout (the older "47 × 11 = 517" figure
+predated articles, later type/feature pages, and the 2026-08-14 batch).
 
 A locale is all-or-nothing: `getStaticPaths` emits every page under a live locale's prefix and
 falls back to English for any slug the bundle omits, so a partial bundle publishes English content
