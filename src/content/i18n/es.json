@@ -3742,6 +3742,160 @@
         ]
       }
     },
+    "svg-qr-code-generator": {
+      "title": "Generador de códigos QR en SVG — Descarga vectorial gratuita",
+      "meta": "QR code SVG gratis que escala a cualquier tamaño sin borrar. Añade logo, personaliza puntos, descarga vector listo para imprimir. Sin registro.",
+      "h1": "Generador de códigos QR en SVG",
+      "subhead": "Un código QR vectorial se escala de una tarjeta de visita a una valla publicitaria sin perder un solo borde nítido. Gratuito, con estilo y listo para imprimir.",
+      "intro": "El PNG sirve para pantallas, pero todo lo que se imprime necesita un vector. Un código QR en SVG es independiente de la resolución — amplíalo 10x o 100x y cada punto se mantiene perfectamente definido porque el archivo describe formas, no píxeles. Este generador crea SVG real con datos de trazado para cada módulo, no una imagen rasterizada envuelta en un contenedor SVG. Descárgalo, insértalo en Illustrator, Figma o InDesign e imprime a cualquier escala.",
+      "howto": {
+        "title": "Cómo crear un código QR en SVG",
+        "steps": [
+          {
+            "name": "Introduce tu contenido",
+            "text": "Pega la URL, texto o datos WiFi que quieres codificar."
+          },
+          {
+            "name": "Dale estilo",
+            "text": "Elige formas de puntos, patrones de esquina, colores y opcionalmente añade un logo central."
+          },
+          {
+            "name": "Descarga SVG",
+            "text": "Cambia a la pestaña SVG y descarga. El archivo es un vector real, listo para imprimir a cualquier tamaño."
+          }
+        ]
+      },
+      "benefits": [
+        {
+          "h": "Resolución infinita",
+          "t": "SVG se escala a cualquier tamaño sin borrosidad — valla, pancarta, tarjeta de visita o pegatina."
+        },
+        {
+          "h": "Trazados vectoriales reales",
+          "t": "Cada punto y patrón de esquina es un trazado real, no un bitmap rasterizado dentro de un envoltorio SVG."
+        },
+        {
+          "h": "Listo para flujo de impresión",
+          "t": "Inserta directamente en Illustrator, InDesign, Figma o cualquier herramienta vectorial. Sin paso de conversión."
+        },
+        {
+          "h": "Logo incluido",
+          "t": "Tu logo central se incrusta en el archivo SVG para que todo el código viaje como un solo recurso."
+        }
+      ],
+      "tips": [
+        "Usa SVG para todo lo impreso — el PNG se pixela al ampliarse más allá de su resolución de exportación",
+        "El tamaño del archivo SVG se mantiene pequeño independientemente de las dimensiones, ya que almacena formas, no píxeles",
+        "Para uso web con tamaño fijo en píxeles, PNG es más sencillo — SVG es excesivo para una publicación social de 300px",
+        "Prueba el código impreso a tamaño final antes de encargar la tirada completa",
+        "Si tu imprenta necesita PDF, abre el SVG en Illustrator o Inkscape y exporta — la calidad es sin pérdida"
+      ],
+      "faq": [
+        {
+          "q": "¿La descarga SVG es gratuita?",
+          "a": "Sí. Tanto la exportación PNG como SVG son gratuitas, sin cuenta, sin marca de agua y sin límite de tamaño en el archivo vectorial."
+        },
+        {
+          "q": "¿Qué es un código QR en SVG?",
+          "a": "Es un código QR guardado como gráfico vectorial. A diferencia del PNG, usa formas matemáticas en lugar de píxeles, por lo que se imprime nítidamente a cualquier escala."
+        },
+        {
+          "q": "¿Puedo añadir un logo a un código QR SVG?",
+          "a": "Sí. Sube un logo PNG y se incrustará en el centro del archivo SVG. Usa corrección de errores Q o H para que siga siendo escaneable."
+        },
+        {
+          "q": "¿Cuándo debería usar SVG en vez de PNG?",
+          "a": "Usa SVG para todo lo impreso — señalización, embalaje, tarjetas de visita, pósteres. PNG para pantallas, redes sociales y apps de mensajería."
+        },
+        {
+          "q": "¿Puedo editar el SVG después de descargarlo?",
+          "a": "Sí. Ábrelo en cualquier editor vectorial — Illustrator, Figma, Inkscape — y ajusta colores, escala o el diseño circundante."
+        },
+        {
+          "q": "¿Funciona el archivo SVG en software de impresión?",
+          "a": "Sí. SVG se abre nativamente en Illustrator, InDesign, Figma, Affinity Designer e Inkscape. Para flujos PDF, exporta desde cualquiera de estos."
+        }
+      ]
+    },
+    "colored-qr-code-generator": {
+      "title": "Generador de códigos QR a color — Gratis",
+      "meta": "QR code a color gratis. Elige colores de fondo y primer plano, personaliza puntos, añade logo. Sin registro ni marca de agua.",
+      "h1": "Generador de códigos QR a color",
+      "subhead": "Olvídate de la cuadrícula negra estándar. Elige cualquier color de fondo y primer plano, mantén la escaneabilidad y descarga un código que coincida con tu marca.",
+      "intro": "Un código QR no tiene que ser negro sobre blanco. Cualquier combinación de colores funciona siempre que el primer plano sea más oscuro que el fondo — los escáneres leen contraste, no colores específicos. Este generador te permite elegir valores hex exactos para los puntos, el fondo y el marco, previsualizar el resultado en tiempo real y te avisa si el contraste baja demasiado para escanear de forma fiable.",
+      "howto": {
+        "title": "Cómo crear un código QR a color",
+        "steps": [
+          {
+            "name": "Introduce tu contenido",
+            "text": "Pega la URL o texto que quieres que abra el código."
+          },
+          {
+            "name": "Elige tus colores",
+            "text": "Abre la sección Colores y elige un color de primer plano (puntos) y de fondo. Mantén el primer plano más oscuro."
+          },
+          {
+            "name": "Revisa la advertencia de contraste",
+            "text": "La vista previa muestra una advertencia si el contraste es demasiado bajo. Ajusta hasta que diga escaneable."
+          },
+          {
+            "name": "Descarga",
+            "text": "Exporta PNG para pantallas o SVG para impresión. Ambos llevan tus colores elegidos."
+          }
+        ]
+      },
+      "benefits": [
+        {
+          "h": "Cualquier color que quieras",
+          "t": "Establece valores hex exactos para puntos, fondo y marco — coincide con tu paleta de marca con precisión."
+        },
+        {
+          "h": "Comprobación de contraste en tiempo real",
+          "t": "La vista previa avisa cuando el contraste es demasiado bajo para escanear, así nunca imprimes un código que falle."
+        },
+        {
+          "h": "Puntos con estilo también",
+          "t": "Combina colores con formas de puntos — estrellas, diamantes, círculos — para un código que parece intencional."
+        },
+        {
+          "h": "Sin marca de agua",
+          "t": "Cada exportación es limpia. Tus colores, tu logo, nada más."
+        }
+      ],
+      "tips": [
+        "Mantén el primer plano más oscuro que el fondo — los escáneres dependen de esta dirección de contraste",
+        "Evita primer plano claro sobre fondo oscuro a menos que pruebes a fondo — algunos teléfonos antiguos tienen problemas con códigos invertidos",
+        "Violeta de marca sobre blanco es un punto de partida seguro — el predeterminado aquí (#6d4dff) cumple contraste AA",
+        "Con fondo de color, aumenta la corrección de errores a Q o H para más margen de escaneo",
+        "Imprime un código de prueba a tamaño final y escanéalo con un teléfono antiguo con luz mixta antes de encargar la tirada"
+      ],
+      "faq": [
+        {
+          "q": "¿Un código QR a color sigue escaneándose?",
+          "a": "Sí, siempre que el primer plano (puntos) sea más oscuro que el fondo. Los escáneres leen contraste, no colores específicos. El generador avisa si el contraste es demasiado bajo."
+        },
+        {
+          "q": "¿Qué colores funcionan mejor?",
+          "a": "Primer plano oscuro sobre fondo claro es lo más fiable. Azul oscuro, violeta, verde oscuro o negro sobre blanco o crema escanean perfectamente. Evita primer planos amarillos o pastel."
+        },
+        {
+          "q": "¿Puedo usar los colores de mi marca?",
+          "a": "Sí. Introduce códigos hex exactos para primer plano, fondo y marco. El verificador de contraste te dice si son escaneables antes de imprimir."
+        },
+        {
+          "q": "¿El código QR a color es gratuito?",
+          "a": "Sí. Selección de color, estilo de puntos y ambos formatos de exportación PNG/SVG son gratuitos, sin cuenta y sin marca de agua."
+        },
+        {
+          "q": "¿Puedo combinar colores con un logo?",
+          "a": "Sí. Añade logo y colores personalizados juntos. Usa corrección de errores Q o H para que el código escanee de forma fiable con ambos."
+        },
+        {
+          "q": "¿Necesito aumentar la corrección de errores para códigos a color?",
+          "a": "No necesariamente para cambios de color básicos. Pero si el fondo de color está cerca del primer plano, subir a Q da más margen. Con logo, siempre usar Q o H."
+        }
+      ]
+    },
     "app-download-qr-code": {
       "title": "Generador de Códigos QR para Apps — Gratis",
       "meta": "Crea gratis un código QR para tu app. Un escaneo abre tu ficha en App Store o Google Play. Personalízalo y descarga PNG o SVG. Sin registro.",

@@ -164,6 +164,7 @@ const TRUST = t.trust.map((x, i) => ({ i: TRUST_ICONS[i], b: x.b, s: x.s }));
 {a === 'type' && page.intro && (
   <section class="blk" style="padding-top:0;"><div class="wrap narrow">
     <div class="prose-sec" style="margin-top:0;"><p>{page.intro}</p></div>
+    {page.updated && <p class="prose-updated">{t.section.updatedPrefix} {page.updated}</p>}
   </div></section>
 )}
 
@@ -253,6 +254,7 @@ const TRUST = t.trust.map((x, i) => ({ i: TRUST_ICONS[i], b: x.b, s: x.s }));
       ))}
     </div>
     <p class="thanks">{t.faqThanks.pre} <a href={SUPPORT_URL} data-support="faq">{t.faqThanks.cta}</a> {t.faqThanks.post}</p>
+    {guide && page.updated && <p class="prose-updated">{t.section.updatedPrefix} {page.updated}</p>}
   </div></section>
 )}
 

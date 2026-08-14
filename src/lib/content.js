@@ -176,18 +176,10 @@ export function schemaGraph(page, locale = 'en') {
     name: SITE.name, publisher: { '@id': `${BASE}/#organization` },
     inLanguage: LIVE_LOCALES.map((loc) => HREFLANG[loc]),
   });
-  if (want.has('SoftwareApplication')) {
-    graph.push({
-      '@type': ['SoftwareApplication', 'WebApplication'],
-      name: page.title, url: canonical,
-      applicationCategory: 'DesignApplication', operatingSystem: 'Web browser',
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      isPartOf: { '@id': `${BASE}/#website` },
-    });
-  }
-  if (want.has('BreadcrumbList') && page.slug) {
-    // Nested pages (/learn/<slug>) get their hub as an intermediate crumb so the
-    // trail matches the on-page breadcrumb.
+  // BreadcrumbList is emitted for every page with a slug — like Organization and
+  // WebSite it is not gated on the page's schema array. Every non-home page has a
+  // logical hierarchy that Google can surface as a breadcrumb rich result.
+  if (page.slug) {
     const parts = page.slug.split('/');
     const trail = [{ '@type': 'ListItem', position: 1, name: 'Home', item: urlFor('', locale) }];
     if (parts.length > 1) {
@@ -199,6 +191,15 @@ export function schemaGraph(page, locale = 'en') {
     }
     trail.push({ '@type': 'ListItem', position: trail.length + 1, name: page.h1, item: canonical });
     graph.push({ '@type': 'BreadcrumbList', itemListElement: trail });
+  }
+  if (want.has('SoftwareApplication')) {
+    graph.push({
+      '@type': ['SoftwareApplication', 'WebApplication'],
+      name: page.title, url: canonical,
+      applicationCategory: 'DesignApplication', operatingSystem: 'Web browser',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      isPartOf: { '@id': `${BASE}/#website` },
+    });
   }
   if (want.has('Article')) {
     graph.push({
@@ -218,7 +219,9 @@ export function schemaGraph(page, locale = 'en') {
       ...(page.updated_iso ? { dateModified: page.updated_iso } : {}),
     });
   }
-  if (want.has('HowTo') && page.howto) {
+  // HowTo is emitted for every page that carries step data — not gated on the
+  // schema array. Most type/industry pages have a howto section that qualifies.
+  if (page.howto) {
     graph.push({
       '@type': 'HowTo', name: page.howto.title,
       step: page.howto.steps.map((s, i) => ({

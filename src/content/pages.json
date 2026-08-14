@@ -261,6 +261,7 @@
       "slug": "",
       "archetype": "home",
       "phase": "1",
+      "lastmod": "2026-08-05",
       "primary": "qr code generator",
       "msv": 1000000,
       "kd": 96,
@@ -367,7 +368,9 @@
           "anchor": "features",
           "links": [
             "/qr-code-with-logo",
-            "/custom-qr-code-generator"
+            "/custom-qr-code-generator",
+            "/svg-qr-code-generator",
+            "/colored-qr-code-generator"
           ]
         }
       ],
@@ -433,6 +436,8 @@
       "slug": "qr-code-with-logo",
       "archetype": "feature",
       "phase": "1",
+      "lastmod": "2026-08-05",
+      "updated": "August 2026",
       "primary": "qr code generator with logo",
       "msv": 2400,
       "kd": 70,
@@ -519,6 +524,8 @@
       "archetype": "type",
       "phase": "1",
       "build": true,
+      "lastmod": "2026-08-05",
+      "updated": "August 2026",
       "primary": "wifi qr code",
       "msv": 2900,
       "kd": 42,
@@ -635,6 +642,8 @@
       "archetype": "type",
       "phase": "1",
       "build": true,
+      "lastmod": "2026-08-05",
+      "updated": "August 2026",
       "primary": "vcard qr code",
       "msv": 1300,
       "kd": 33,
@@ -825,6 +834,8 @@
       "slug": "google-review-qr-code",
       "archetype": "type",
       "phase": "1",
+      "lastmod": "2026-08-05",
+      "updated": "August 2026",
       "primary": "google review qr code",
       "msv": 1900,
       "kd": 40,
@@ -984,6 +995,8 @@
       "slug": "menu-qr-code",
       "archetype": "type",
       "phase": "1",
+      "lastmod": "2026-08-05",
+      "updated": "August 2026",
       "primary": "qr code menu",
       "msv": 1000,
       "kd": 25,
@@ -1759,6 +1772,224 @@
       ]
     },
     {
+      "slug": "svg-qr-code-generator",
+      "archetype": "feature",
+      "phase": "2",
+      "lastmod": "2026-08-13",
+      "updated": "August 2026",
+      "primary": "svg qr code generator",
+      "msv": 1600,
+      "kd": 35,
+      "secondaries": [
+        "qr code svg",
+        "vector qr code generator",
+        "qr code svg download"
+      ],
+      "title": "SVG QR Code Generator — Free Vector Download",
+      "meta": "Generate a free SVG QR code that scales to any size without blur. Add your logo, style the dots, download a print-ready vector file. No sign-up.",
+      "h1": "SVG QR Code Generator",
+      "subhead": "A vector QR code scales from a business card to a billboard without losing a single sharp edge. Free, styled, and ready to print.",
+      "tool": {
+        "mode": "url",
+        "note": "Standard generator with SVG tab pre-selected in the format row."
+      },
+      "intro": "PNG is fine for screens, but anything that touches ink needs a vector. An SVG QR code is resolution-independent — enlarge it 10x or 100x and every dot stays razor-sharp because the file describes shapes, not pixels. This generator builds true SVG with path data for every module, not a rasterized image wrapped in an SVG container. Download it, drop it into Illustrator, Figma or InDesign, and print at any scale.",
+      "howto": {
+        "title": "How to make an SVG QR code",
+        "steps": [
+          {
+            "name": "Enter your content",
+            "text": "Paste the URL, text, or WiFi details you want the code to encode."
+          },
+          {
+            "name": "Style it",
+            "text": "Pick dot shapes, finder patterns, colors, and optionally add a center logo."
+          },
+          {
+            "name": "Download SVG",
+            "text": "Switch to the SVG tab and download. The file is a true vector, ready for print at any size."
+          }
+        ]
+      },
+      "benefits": [
+        {
+          "h": "Infinite resolution",
+          "t": "SVG scales to any size with zero blur — billboard, banner, business card, or sticker."
+        },
+        {
+          "h": "True vector paths",
+          "t": "Every dot and finder pattern is a real path, not a rasterized bitmap inside an SVG wrapper."
+        },
+        {
+          "h": "Print-workflow ready",
+          "t": "Drop straight into Illustrator, InDesign, Figma or any vector tool. No conversion step."
+        },
+        {
+          "h": "Logo included",
+          "t": "Your center logo is embedded in the SVG file so the whole code travels as one asset."
+        }
+      ],
+      "tips": [
+        "Use SVG for anything printed — PNG pixelates when enlarged past its export resolution",
+        "The SVG file size stays small regardless of the output dimensions, since it stores shapes not pixels",
+        "For web use where you need a fixed pixel size, PNG is simpler — SVG is overkill for a 300px social post",
+        "Test the printed code at final size before committing to a full run",
+        "If your print vendor needs PDF, open the SVG in Illustrator or Inkscape and export — quality is lossless"
+      ],
+      "other_generators": [
+        "/url-qr-code",
+        "/qr-code-with-logo",
+        "/custom-qr-code-generator"
+      ],
+      "related": [
+        "/learn/png-or-svg-qr-code",
+        "/learn/qr-code-print-size",
+        "/qr-codes-for-business-cards",
+        "/qr-codes-for-packaging"
+      ],
+      "faq": [
+        {
+          "q": "Is the SVG download free?",
+          "a": "Yes. Both PNG and SVG exports are free with no account, no watermark, and no size limit on the vector file."
+        },
+        {
+          "q": "What is an SVG QR code?",
+          "a": "It is a QR code saved as a vector graphic. Unlike a PNG, it uses mathematical shapes instead of pixels, so it prints sharply at any scale."
+        },
+        {
+          "q": "Can I add a logo to an SVG QR code?",
+          "a": "Yes. Upload a PNG logo and it is embedded in the center of the SVG file. Use Q or H error correction to keep it scannable."
+        },
+        {
+          "q": "When should I use SVG instead of PNG?",
+          "a": "Use SVG for anything printed — signage, packaging, business cards, posters. Use PNG for screens, social media, and messaging apps."
+        },
+        {
+          "q": "Can I edit the SVG after downloading?",
+          "a": "Yes. Open it in any vector editor — Illustrator, Figma, Inkscape — and adjust colors, scale, or surrounding artwork."
+        },
+        {
+          "q": "Does the SVG file work in print software?",
+          "a": "Yes. SVG opens natively in Illustrator, InDesign, Figma, Affinity Designer, and Inkscape. For PDF workflows, export from any of these."
+        }
+      ],
+      "schema": [
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
+      "slug": "colored-qr-code-generator",
+      "archetype": "feature",
+      "phase": "2",
+      "lastmod": "2026-08-13",
+      "updated": "August 2026",
+      "primary": "colored qr code generator",
+      "msv": 1300,
+      "kd": 30,
+      "secondaries": [
+        "color qr code",
+        "qr code with color",
+        "colorful qr code generator"
+      ],
+      "title": "Colored QR Code Generator — Free, Custom Colors",
+      "meta": "Create a colored QR code free. Pick any foreground and background color, style the dots, add your logo. No sign-up, no watermark. PNG or SVG.",
+      "h1": "Colored QR Code Generator",
+      "subhead": "Ditch the plain black grid. Set any foreground and background color, keep it scannable, and download a code that matches your brand.",
+      "tool": {
+        "mode": "url",
+        "note": "Standard generator with the Colors row expanded by default."
+      },
+      "intro": "A QR code does not have to be black on white. Any color combination works as long as the foreground is darker than the background — scanners read contrast, not specific colors. This generator lets you pick exact hex values for the dots, the background, and the frame, preview the result in real time, and warns you if contrast drops too low to scan reliably.",
+      "howto": {
+        "title": "How to make a colored QR code",
+        "steps": [
+          {
+            "name": "Enter your content",
+            "text": "Paste the URL or text you want the code to open."
+          },
+          {
+            "name": "Set your colors",
+            "text": "Open the Colors section and pick a foreground (dots) and background color. Keep the foreground darker."
+          },
+          {
+            "name": "Check the contrast warning",
+            "text": "The preview shows a warning if contrast is too low. Adjust until it says scannable."
+          },
+          {
+            "name": "Download",
+            "text": "Export PNG for screens or SVG for print. Both carry your chosen colors."
+          }
+        ]
+      },
+      "benefits": [
+        {
+          "h": "Any color you want",
+          "t": "Set exact hex values for dots, background, and frame — match your brand palette precisely."
+        },
+        {
+          "h": "Real-time contrast check",
+          "t": "The preview warns when contrast is too low to scan, so you never print a code that fails."
+        },
+        {
+          "h": "Styled dots too",
+          "t": "Combine colors with dot shapes — stars, diamonds, circles — for a code that looks intentional."
+        },
+        {
+          "h": "No watermark",
+          "t": "Every export is clean. Your colors, your logo, nothing else."
+        }
+      ],
+      "tips": [
+        "Keep the foreground darker than the background — scanners rely on this contrast direction",
+        "Avoid light foreground on dark background unless you test thoroughly, as some older phones struggle with inverted codes",
+        "Brand violet on white is a safe starting point — the default here (#6d4dff) passes AA contrast",
+        "If using a colored background, increase error correction to Q or H for extra scan margin",
+        "Print a test code at final size and scan it with an older phone in mixed lighting before committing"
+      ],
+      "other_generators": [
+        "/custom-qr-code-generator",
+        "/qr-code-with-logo",
+        "/url-qr-code"
+      ],
+      "related": [
+        "/learn/qr-code-colors-that-scan",
+        "/learn/add-logo-without-breaking-qr-code",
+        "/qr-codes-for-packaging",
+        "/qr-codes-for-marketing"
+      ],
+      "faq": [
+        {
+          "q": "Can a colored QR code still scan?",
+          "a": "Yes, as long as the foreground (dots) is darker than the background. Scanners read contrast, not specific colors. The generator warns you if contrast is too low."
+        },
+        {
+          "q": "What colors work best?",
+          "a": "Dark foreground on light background is most reliable. Deep blue, violet, dark green, or black on white or cream all scan perfectly. Avoid yellow or pastel foregrounds."
+        },
+        {
+          "q": "Can I use my brand colors?",
+          "a": "Yes. Enter exact hex codes for the foreground, background, and frame. The contrast checker tells you whether they scan before you print."
+        },
+        {
+          "q": "Is the colored QR code free?",
+          "a": "Yes. Color picking, dot styling, and both PNG/SVG exports are free with no account and no watermark."
+        },
+        {
+          "q": "Can I combine colors with a logo?",
+          "a": "Yes. Add a logo and custom colors together. Use Q or H error correction so the code scans reliably with both."
+        },
+        {
+          "q": "Do I need to increase error correction for colored codes?",
+          "a": "Not necessarily for basic color changes. But if you use a colored background close to the foreground, stepping up to Q adds scan margin. With a logo, always use Q or H."
+        }
+      ],
+      "schema": [
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
       "slug": "crypto-qr-code",
       "archetype": "type",
       "phase": "1b",
@@ -1843,6 +2074,8 @@
       "slug": "url-qr-code",
       "archetype": "type",
       "phase": "1b",
+      "lastmod": "2026-08-05",
+      "updated": "August 2026",
       "primary": "url qr code generator",
       "msv": 390,
       "kd": 90,

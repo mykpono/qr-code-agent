@@ -9,6 +9,13 @@ const BASE = 'https://qrcodeagent.net';
 const data = JSON.parse(readFileSync(new URL('../src/content/pages.json', import.meta.url)));
 const today = new Date().toISOString().slice(0, 10);
 
+// Per-page lastmod: prefer the page's own `lastmod` field (set when content
+// actually changes), then `updated_iso` (from learn articles), fall back to
+// today for pages that don't declare one. This gives search engines genuine
+// freshness signals per URL instead of a uniform date that makes lastmod
+// meaningless.
+const lastmodFor = (page) => page.lastmod || page.updated_iso || today;
+
 // Must mirror LOCALE_ORDER / HREFLANG in src/lib/content.js.
 //
 // This is a real duplicate, not a re-export: lib/content.js resolves its bundles
@@ -49,7 +56,7 @@ const urls = LIVE.flatMap((locale) =>
     return `  <url>
     <loc>${loc}</loc>
 ${alts}
-    <lastmod>${today}</lastmod>
+    <lastmod>${lastmodFor(p)}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>${pr}</priority>
   </url>`;
