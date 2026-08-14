@@ -4294,6 +4294,79 @@
         ]
       }
     },
+    "svg-qr-code-generator": {
+      "title": "Generator QR Code SVG — Unduh Vektor Gratis",
+      "meta": "Buat QR code SVG gratis yang bisa diperbesar ke ukuran berapa pun tanpa buram. Tambahkan logo, ubah gaya titik, unduh file vektor siap cetak. Tanpa daftar.",
+      "h1": "Generator QR Code SVG",
+      "subhead": "QR code vektor bisa diskalakan dari kartu nama sampai billboard tanpa kehilangan ketajaman. Gratis, bergaya, dan siap cetak.",
+      "intro": "PNG cukup untuk layar, tapi segala sesuatu yang dicetak membutuhkan vektor. QR code SVG tidak bergantung pada resolusi — perbesar 10x atau 100x dan setiap titik tetap tajam karena file mendeskripsikan bentuk, bukan piksel. Generator ini membuat SVG asli dengan data path untuk setiap modul, bukan gambar raster yang dibungkus dalam kontainer SVG. Unduh, masukkan ke Illustrator, Figma atau InDesign, dan cetak dalam ukuran berapa pun.",
+      "howto": {
+        "title": "Cara membuat QR code SVG",
+        "steps": [
+          {"name": "Masukkan konten Anda", "text": "Tempel URL, teks, atau detail WiFi yang ingin dikodekan."},
+          {"name": "Beri gaya", "text": "Pilih bentuk titik, pola sudut, warna, dan opsional tambahkan logo di tengah."},
+          {"name": "Unduh SVG", "text": "Beralih ke tab SVG dan unduh. File ini adalah vektor asli, siap cetak dalam ukuran berapa pun."}
+        ]
+      },
+      "benefits": [
+        {"h": "Resolusi tak terbatas", "t": "SVG bisa diskalakan ke ukuran berapa pun tanpa buram — billboard, spanduk, kartu nama, atau stiker."},
+        {"h": "Path vektor asli", "t": "Setiap titik dan pola sudut adalah path nyata, bukan bitmap raster di dalam pembungkus SVG."},
+        {"h": "Siap untuk alur cetak", "t": "Masukkan langsung ke Illustrator, InDesign, Figma atau alat vektor apa pun. Tanpa langkah konversi."},
+        {"h": "Logo termasuk", "t": "Logo tengah Anda tertanam dalam file SVG sehingga seluruh kode berjalan sebagai satu aset."}
+      ],
+      "tips": [
+        "Gunakan SVG untuk semua yang dicetak — PNG menjadi berpiksel saat diperbesar melampaui resolusi ekspornya",
+        "Ukuran file SVG tetap kecil berapa pun dimensi output, karena menyimpan bentuk bukan piksel",
+        "Untuk penggunaan web dengan ukuran piksel tetap, PNG lebih sederhana — SVG berlebihan untuk posting sosial 300px",
+        "Uji kode cetak pada ukuran akhir sebelum memesan cetakan penuh",
+        "Jika vendor cetak membutuhkan PDF, buka SVG di Illustrator atau Inkscape dan ekspor — kualitas tanpa kehilangan"
+      ],
+      "faq": [
+        {"q": "Apakah unduhan SVG gratis?", "a": "Ya. Ekspor PNG dan SVG gratis tanpa akun, tanpa watermark, dan tanpa batas ukuran pada file vektor."},
+        {"q": "Apa itu QR code SVG?", "a": "QR code yang disimpan sebagai grafik vektor. Berbeda dari PNG, ia menggunakan bentuk matematis alih-alih piksel, sehingga tercetak tajam pada skala berapa pun."},
+        {"q": "Bisakah saya menambahkan logo ke QR code SVG?", "a": "Ya. Unggah logo PNG dan akan tertanam di tengah file SVG. Gunakan koreksi error Q atau H agar tetap bisa dipindai."},
+        {"q": "Kapan sebaiknya menggunakan SVG daripada PNG?", "a": "Gunakan SVG untuk semua cetakan — signage, kemasan, kartu nama, poster. PNG untuk layar, media sosial, dan aplikasi pesan."},
+        {"q": "Bisakah saya mengedit SVG setelah mengunduhnya?", "a": "Ya. Buka di editor vektor apa pun — Illustrator, Figma, Inkscape — dan sesuaikan warna, skala, atau artwork di sekitarnya."},
+        {"q": "Apakah file SVG berfungsi di software cetak?", "a": "Ya. SVG dibuka secara native di Illustrator, InDesign, Figma, Affinity Designer, dan Inkscape. Untuk alur kerja PDF, ekspor dari salah satu program ini."}
+      ]
+    },
+    "colored-qr-code-generator": {
+      "title": "Generator QR Code Berwarna — Gratis, Warna Kustom",
+      "meta": "Buat QR code berwarna gratis. Pilih warna depan dan belakang apa pun, beri gaya titik, tambahkan logo. Tanpa daftar, tanpa watermark. PNG atau SVG.",
+      "h1": "Generator QR Code Berwarna",
+      "subhead": "Tinggalkan kotak hitam biasa. Atur warna depan dan belakang sesuai keinginan, pastikan tetap bisa dipindai, dan unduh kode yang cocok dengan merek Anda.",
+      "intro": "QR code tidak harus hitam di atas putih. Kombinasi warna apa pun berfungsi selama bagian depan lebih gelap dari latar belakang — pemindai membaca kontras, bukan warna tertentu. Generator ini memungkinkan Anda memilih nilai hex yang tepat untuk titik, latar belakang, dan bingkai, melihat pratinjau hasilnya secara real-time, dan memperingatkan jika kontras turun terlalu rendah untuk pemindaian yang andal.",
+      "howto": {
+        "title": "Cara membuat QR code berwarna",
+        "steps": [
+          {"name": "Masukkan konten Anda", "text": "Tempel URL atau teks yang ingin dibuka oleh kode."},
+          {"name": "Atur warna Anda", "text": "Buka bagian Warna dan pilih warna depan (titik) dan latar belakang. Jaga agar depan lebih gelap."},
+          {"name": "Periksa peringatan kontras", "text": "Pratinjau menampilkan peringatan jika kontras terlalu rendah. Sesuaikan sampai tertulis bisa dipindai."},
+          {"name": "Unduh", "text": "Ekspor PNG untuk layar atau SVG untuk cetak. Keduanya membawa warna pilihan Anda."}
+        ]
+      },
+      "benefits": [
+        {"h": "Warna apa pun yang Anda mau", "t": "Tetapkan nilai hex tepat untuk titik, latar belakang, dan bingkai — cocokkan palet merek Anda dengan presisi."},
+        {"h": "Pemeriksaan kontras real-time", "t": "Pratinjau memperingatkan saat kontras terlalu rendah untuk dipindai, jadi Anda tak pernah mencetak kode yang gagal."},
+        {"h": "Titik bergaya juga", "t": "Gabungkan warna dengan bentuk titik — bintang, berlian, lingkaran — untuk kode yang terlihat disengaja."},
+        {"h": "Tanpa watermark", "t": "Setiap ekspor bersih. Warna Anda, logo Anda, tidak ada yang lain."}
+      ],
+      "tips": [
+        "Jaga bagian depan lebih gelap dari latar belakang — pemindai mengandalkan arah kontras ini",
+        "Hindari depan terang di atas latar gelap kecuali Anda menguji dengan teliti — beberapa ponsel lama kesulitan dengan kode terbalik",
+        "Ungu merek di atas putih adalah titik awal yang aman — default di sini (#6d4dff) memenuhi kontras AA",
+        "Jika menggunakan latar berwarna, tingkatkan koreksi error ke Q atau H untuk margin pemindaian lebih",
+        "Cetak kode uji pada ukuran akhir dan pindai dengan ponsel lama di pencahayaan campuran sebelum memesan cetakan penuh"
+      ],
+      "faq": [
+        {"q": "Apakah QR code berwarna masih bisa dipindai?", "a": "Ya, selama bagian depan (titik) lebih gelap dari latar belakang. Pemindai membaca kontras, bukan warna tertentu. Generator memperingatkan jika kontras terlalu rendah."},
+        {"q": "Warna apa yang paling baik?", "a": "Depan gelap di atas latar terang paling andal. Biru tua, ungu, hijau tua, atau hitam di atas putih atau krem memindai dengan sempurna. Hindari depan kuning atau pastel."},
+        {"q": "Bisakah saya menggunakan warna merek saya?", "a": "Ya. Masukkan kode hex tepat untuk depan, latar belakang, dan bingkai. Pemeriksa kontras memberi tahu apakah bisa dipindai sebelum cetak."},
+        {"q": "Apakah QR code berwarna gratis?", "a": "Ya. Pemilihan warna, gaya titik, dan kedua format ekspor PNG/SVG gratis, tanpa akun dan tanpa watermark."},
+        {"q": "Bisakah saya menggabungkan warna dengan logo?", "a": "Ya. Tambahkan logo dan warna kustom bersama. Gunakan koreksi error Q atau H agar kode memindai dengan andal dengan keduanya."},
+        {"q": "Apakah saya perlu meningkatkan koreksi error untuk kode berwarna?", "a": "Tidak selalu untuk perubahan warna dasar. Tapi jika latar berwarna dekat dengan depan, naik ke Q memberi margin lebih. Dengan logo, selalu gunakan Q atau H."}
+      ]
+    },
     "app-download-qr-code": {
       "title": "Generator QR Code App Store — Gratis",
       "meta": "Buat QR code gratis untuk halaman aplikasi Anda. Pindai untuk membuka App Store atau Google Play. Beri identitas merek, unduh PNG atau SVG.",

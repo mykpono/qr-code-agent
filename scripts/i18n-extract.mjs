@@ -42,7 +42,7 @@ const OBJ_LIST_FIELDS = {
 // Fields that are routing, config, dates or design tokens — never translated.
 export const STRUCTURAL_FIELDS = new Set(['slug', 'archetype', 'phase', 'build', 'primary',
   'msv', 'kd', 'secondaries', 'tool', 'related', 'other_generators', 'schema', 'priority',
-  'published', 'updated_iso', 'cta_href', 'href', 'anchor', 'links', 'fg', 'bg', 'icon',
+  'published', 'updated_iso', 'lastmod', 'cta_href', 'href', 'anchor', 'links', 'fg', 'bg', 'icon',
   'date', 'author', 'cover', 'readingTime', 'locale',
   'mode', 'note',            // tool.* — generator config and internal build notes
   'dot', 'finder', 'seed']); // tools[].* — QR style tokens for the thumbnail
