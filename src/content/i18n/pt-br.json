@@ -2427,6 +2427,12 @@
       ],
       "articles": [
         {
+          "cat": "Por setor",
+          "title": "Como usar QR codes em uma cafeteria",
+          "text": "Cardápio, WiFi para clientes e fidelidade — onde cada código fica no balcão, no copo e na vitrine.",
+          "meta": "8 min de leitura"
+        },
+        {
           "cat": "Básico",
           "title": "QR code ou código de barras: a diferença real",
           "text": "Um ponteiro contra uma carga de dados — e o que o GS1 Sunrise 2027 muda para as embalagens.",
@@ -4303,16 +4309,37 @@
       "howto": {
         "title": "Como criar um QR code SVG",
         "steps": [
-          {"name": "Insira seu conteúdo", "text": "Cole a URL, texto ou dados WiFi que deseja codificar."},
-          {"name": "Estilize", "text": "Escolha formas de pontos, padrões de canto, cores e opcionalmente adicione um logo central."},
-          {"name": "Baixe SVG", "text": "Mude para a aba SVG e baixe. O arquivo é um vetor real, pronto para imprimir em qualquer tamanho."}
+          {
+            "name": "Insira seu conteúdo",
+            "text": "Cole a URL, texto ou dados WiFi que deseja codificar."
+          },
+          {
+            "name": "Estilize",
+            "text": "Escolha formas de pontos, padrões de canto, cores e opcionalmente adicione um logo central."
+          },
+          {
+            "name": "Baixe SVG",
+            "text": "Mude para a aba SVG e baixe. O arquivo é um vetor real, pronto para imprimir em qualquer tamanho."
+          }
         ]
       },
       "benefits": [
-        {"h": "Resolução infinita", "t": "SVG escala para qualquer tamanho sem borrar — outdoor, banner, cartão de visita ou adesivo."},
-        {"h": "Caminhos vetoriais reais", "t": "Cada ponto e padrão de canto é um caminho real, não um bitmap rasterizado dentro de um invólucro SVG."},
-        {"h": "Pronto para fluxo de impressão", "t": "Insira direto no Illustrator, InDesign, Figma ou qualquer ferramenta vetorial. Sem etapa de conversão."},
-        {"h": "Logo incluído", "t": "Seu logo central é incorporado no arquivo SVG para que todo o código viaje como um único recurso."}
+        {
+          "h": "Resolução infinita",
+          "t": "SVG escala para qualquer tamanho sem borrar — outdoor, banner, cartão de visita ou adesivo."
+        },
+        {
+          "h": "Caminhos vetoriais reais",
+          "t": "Cada ponto e padrão de canto é um caminho real, não um bitmap rasterizado dentro de um invólucro SVG."
+        },
+        {
+          "h": "Pronto para fluxo de impressão",
+          "t": "Insira direto no Illustrator, InDesign, Figma ou qualquer ferramenta vetorial. Sem etapa de conversão."
+        },
+        {
+          "h": "Logo incluído",
+          "t": "Seu logo central é incorporado no arquivo SVG para que todo o código viaje como um único recurso."
+        }
       ],
       "tips": [
         "Use SVG para tudo que é impresso — PNG pixeliza ao ser ampliado além de sua resolução de exportação",
@@ -4322,12 +4349,30 @@
         "Se sua gráfica precisa de PDF, abra o SVG no Illustrator ou Inkscape e exporte — a qualidade é sem perdas"
       ],
       "faq": [
-        {"q": "O download SVG é gratuito?", "a": "Sim. Exportação PNG e SVG são gratuitas, sem conta, sem marca d'água e sem limite de tamanho no arquivo vetorial."},
-        {"q": "O que é um QR code SVG?", "a": "É um QR code salvo como gráfico vetorial. Diferente do PNG, usa formas matemáticas em vez de pixels, então imprime nitidamente em qualquer escala."},
-        {"q": "Posso adicionar um logo ao QR code SVG?", "a": "Sim. Envie um logo PNG e ele será incorporado no centro do arquivo SVG. Use correção de erro Q ou H para manter a leitura."},
-        {"q": "Quando devo usar SVG em vez de PNG?", "a": "Use SVG para tudo impresso — sinalização, embalagem, cartões de visita, pôsteres. PNG para telas, redes sociais e apps de mensagem."},
-        {"q": "Posso editar o SVG depois de baixar?", "a": "Sim. Abra em qualquer editor vetorial — Illustrator, Figma, Inkscape — e ajuste cores, escala ou arte ao redor."},
-        {"q": "O arquivo SVG funciona em software de impressão?", "a": "Sim. SVG abre nativamente no Illustrator, InDesign, Figma, Affinity Designer e Inkscape. Para fluxos PDF, exporte de qualquer um desses."}
+        {
+          "q": "O download SVG é gratuito?",
+          "a": "Sim. Exportação PNG e SVG são gratuitas, sem conta, sem marca d'água e sem limite de tamanho no arquivo vetorial."
+        },
+        {
+          "q": "O que é um QR code SVG?",
+          "a": "É um QR code salvo como gráfico vetorial. Diferente do PNG, usa formas matemáticas em vez de pixels, então imprime nitidamente em qualquer escala."
+        },
+        {
+          "q": "Posso adicionar um logo ao QR code SVG?",
+          "a": "Sim. Envie um logo PNG e ele será incorporado no centro do arquivo SVG. Use correção de erro Q ou H para manter a leitura."
+        },
+        {
+          "q": "Quando devo usar SVG em vez de PNG?",
+          "a": "Use SVG para tudo impresso — sinalização, embalagem, cartões de visita, pôsteres. PNG para telas, redes sociais e apps de mensagem."
+        },
+        {
+          "q": "Posso editar o SVG depois de baixar?",
+          "a": "Sim. Abra em qualquer editor vetorial — Illustrator, Figma, Inkscape — e ajuste cores, escala ou arte ao redor."
+        },
+        {
+          "q": "O arquivo SVG funciona em software de impressão?",
+          "a": "Sim. SVG abre nativamente no Illustrator, InDesign, Figma, Affinity Designer e Inkscape. Para fluxos PDF, exporte de qualquer um desses."
+        }
       ]
     },
     "colored-qr-code-generator": {
@@ -4339,17 +4384,41 @@
       "howto": {
         "title": "Como criar um QR code colorido",
         "steps": [
-          {"name": "Insira seu conteúdo", "text": "Cole a URL ou texto que o código deve abrir."},
-          {"name": "Defina suas cores", "text": "Abra a seção Cores e escolha cor de frente (pontos) e de fundo. Mantenha a frente mais escura."},
-          {"name": "Verifique o aviso de contraste", "text": "A pré-visualização mostra um aviso se o contraste estiver muito baixo. Ajuste até aparecer legível."},
-          {"name": "Baixe", "text": "Exporte PNG para telas ou SVG para impressão. Ambos carregam suas cores escolhidas."}
+          {
+            "name": "Insira seu conteúdo",
+            "text": "Cole a URL ou texto que o código deve abrir."
+          },
+          {
+            "name": "Defina suas cores",
+            "text": "Abra a seção Cores e escolha cor de frente (pontos) e de fundo. Mantenha a frente mais escura."
+          },
+          {
+            "name": "Verifique o aviso de contraste",
+            "text": "A pré-visualização mostra um aviso se o contraste estiver muito baixo. Ajuste até aparecer legível."
+          },
+          {
+            "name": "Baixe",
+            "text": "Exporte PNG para telas ou SVG para impressão. Ambos carregam suas cores escolhidas."
+          }
         ]
       },
       "benefits": [
-        {"h": "Qualquer cor que você quiser", "t": "Defina valores hex exatos para pontos, fundo e moldura — combine sua paleta de marca com precisão."},
-        {"h": "Verificação de contraste em tempo real", "t": "A pré-visualização avisa quando o contraste é muito baixo para leitura, então você nunca imprime um código que falha."},
-        {"h": "Pontos estilizados também", "t": "Combine cores com formas de pontos — estrelas, diamantes, círculos — para um código que parece intencional."},
-        {"h": "Sem marca d'água", "t": "Cada exportação é limpa. Suas cores, seu logo, nada mais."}
+        {
+          "h": "Qualquer cor que você quiser",
+          "t": "Defina valores hex exatos para pontos, fundo e moldura — combine sua paleta de marca com precisão."
+        },
+        {
+          "h": "Verificação de contraste em tempo real",
+          "t": "A pré-visualização avisa quando o contraste é muito baixo para leitura, então você nunca imprime um código que falha."
+        },
+        {
+          "h": "Pontos estilizados também",
+          "t": "Combine cores com formas de pontos — estrelas, diamantes, círculos — para um código que parece intencional."
+        },
+        {
+          "h": "Sem marca d'água",
+          "t": "Cada exportação é limpa. Suas cores, seu logo, nada mais."
+        }
       ],
       "tips": [
         "Mantenha a frente mais escura que o fundo — leitores dependem dessa direção de contraste",
@@ -4359,12 +4428,30 @@
         "Imprima um código de teste no tamanho final e escaneie com um celular antigo em luz mista antes de encomendar a tiragem"
       ],
       "faq": [
-        {"q": "Um QR code colorido ainda funciona?", "a": "Sim, desde que a frente (pontos) seja mais escura que o fundo. Leitores detectam contraste, não cores específicas. O gerador avisa se o contraste estiver muito baixo."},
-        {"q": "Quais cores funcionam melhor?", "a": "Frente escura sobre fundo claro é mais confiável. Azul escuro, roxo, verde escuro ou preto sobre branco ou creme leem perfeitamente. Evite frentes amarelas ou pastel."},
-        {"q": "Posso usar as cores da minha marca?", "a": "Sim. Insira códigos hex exatos para frente, fundo e moldura. O verificador de contraste diz se são legíveis antes de imprimir."},
-        {"q": "O QR code colorido é gratuito?", "a": "Sim. Seleção de cor, estilo de pontos e ambos formatos PNG/SVG são gratuitos, sem conta e sem marca d'água."},
-        {"q": "Posso combinar cores com logo?", "a": "Sim. Adicione logo e cores personalizadas juntos. Use correção de erro Q ou H para que o código leia com ambos."},
-        {"q": "Preciso aumentar correção de erro para códigos coloridos?", "a": "Não necessariamente para mudanças básicas de cor. Mas se o fundo colorido estiver próximo da frente, subir para Q dá mais margem. Com logo, sempre use Q ou H."}
+        {
+          "q": "Um QR code colorido ainda funciona?",
+          "a": "Sim, desde que a frente (pontos) seja mais escura que o fundo. Leitores detectam contraste, não cores específicas. O gerador avisa se o contraste estiver muito baixo."
+        },
+        {
+          "q": "Quais cores funcionam melhor?",
+          "a": "Frente escura sobre fundo claro é mais confiável. Azul escuro, roxo, verde escuro ou preto sobre branco ou creme leem perfeitamente. Evite frentes amarelas ou pastel."
+        },
+        {
+          "q": "Posso usar as cores da minha marca?",
+          "a": "Sim. Insira códigos hex exatos para frente, fundo e moldura. O verificador de contraste diz se são legíveis antes de imprimir."
+        },
+        {
+          "q": "O QR code colorido é gratuito?",
+          "a": "Sim. Seleção de cor, estilo de pontos e ambos formatos PNG/SVG são gratuitos, sem conta e sem marca d'água."
+        },
+        {
+          "q": "Posso combinar cores com logo?",
+          "a": "Sim. Adicione logo e cores personalizadas juntos. Use correção de erro Q ou H para que o código leia com ambos."
+        },
+        {
+          "q": "Preciso aumentar correção de erro para códigos coloridos?",
+          "a": "Não necessariamente para mudanças básicas de cor. Mas se o fundo colorido estiver próximo da frente, subir para Q dá mais margem. Com logo, sempre use Q ou H."
+        }
       ]
     },
     "app-download-qr-code": {
@@ -4697,6 +4784,171 @@
           }
         ]
       }
+    },
+    "learn/coffee-shop-qr-code-guide": {
+      "title": "Como usar QR codes em uma cafeteria",
+      "meta": "Os três QR codes que uma cafeteria realmente precisa — cardápio, WiFi e fidelidade — onde colocar cada um no balcão ou no copo e como mantê-los legíveis.",
+      "h1": "Como usar QR codes em uma cafeteria",
+      "subhead": "Três códigos, um balcão e um copo de papel: onde cada um fica e os detalhes de impressão que decidem se o cliente escaneia antes de o café ficar pronto.",
+      "cat": "Por setor",
+      "updated": "agosto de 2026",
+      "reading": "8 min de leitura",
+      "faq": [
+        {
+          "q": "Quantos QR codes uma cafeteria precisa?",
+          "a": "Dois ou três: cardápio e WiFi para clientes sempre; fidelidade ou um código de avaliação se você tiver. Coloque cardápio e WiFi no cartão de balcão, fidelidade no copo, e a avaliação na luva do copo ou no comprovante."
+        },
+        {
+          "q": "Qual tamanho de QR code cabe em um copo de café ou na luva?",
+          "a": "2,5 cm é o piso; o copo é curvo, então 3 cm em uma área plana impressa escaneia com mais confiabilidade. Mantenha uma zona de silêncio de quatro módulos e não envolva o padrão na parede do copo."
+        },
+        {
+          "q": "Posso mudar o cardápio sem reimprimir os copos?",
+          "a": "Sim, se o código apontar para um endereço que você controla. Mude a página ou substitua o PDF na mesma URL e todas as luvas impressas continuam funcionando."
+        },
+        {
+          "q": "Um QR code de WiFi é seguro para uma cafeteria?",
+          "a": "Use apenas para uma rede de visitantes. A senha fica armazenada como texto legível no padrão, então qualquer pessoa que fotografar o código consegue lê-la."
+        },
+        {
+          "q": "QR codes em copos expiram?",
+          "a": "Um código estático nunca expira e não tem assinatura. Ele funciona enquanto a página para a qual aponta continuar existindo nesse mesmo endereço."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Os três códigos que valem a pena",
+          "p": [
+            "Uma cafeteria precisa de dois códigos no primeiro dia e de um terceiro se você tiver uma página de fidelidade ou para repetir o pedido. O código do cardápio é para a fila e a vitrine. O código de WiFi para clientes é para quem senta. A fidelidade — ou um link simples para repetir o pedido — fica no copo, de onde sai com o cliente. Um código de avaliação no Google é opcional e pertence à luva do copo ou ao comprovante, nunca à porta.",
+            "É um conjunto mais enxuto do que o de um restaurante completo, e deve continuar enxuto. Um balcão já carrega o caixa, a vitrine de doces, o pote de gorjeta e uma floresta de adesivos. Códigos extras competem entre si e com a bebida. Se o cliente não conseguir distinguir qual quadrado escanear antes de o barista chamar o nome, nenhum deles será escaneado.",
+            "Imprima os três nas mesmas cores e no mesmo estilo dos pontos para que pareçam parte da loja, não três aplicativos diferentes. O rótulo embaixo de cada código faz o trabalho que o padrão não consegue: escreva Cardápio, WiFi para clientes ou Cartão fidelidade em letras grandes o bastante para ler da fila."
+          ],
+          "list": [
+            "Cardápio — cartão de balcão, vitrine, o lado da vitrine de doces, sacola para viagem.",
+            "WiFi para clientes — o mesmo cartão de balcão, um pequeno display em cada mesa, o envelopamento do caixa.",
+            "Fidelidade ou repetir o pedido — luva do copo ou parede do copo; Instagram se você não tiver cartão.",
+            "Avaliação no Google — luva, comprovante ou a sacola. Nunca a entrada."
+          ]
+        },
+        {
+          "h": "Aponte o código do cardápio para um link que você controla",
+          "p": [
+            "Um QR code estático grava o destino no quadrado impresso. Você não consegue editá-lo depois, e esse é exatamente o ponto — não há assinatura e nada para expirar — e também é a armadilha. Codifique um endereço que você possui, normalmente seudominio.com/cardapio, e mude a página por trás dele sempre que os especiais mudarem. Codifique uma prévia do Google Drive, um compartilhamento do Dropbox ou o link do Canva desta semana e você vai reimprimir cada copo e cada cartão de balcão na próxima vez que essa URL morrer.",
+            "A regra do nome do arquivo é a que as cafeterias realmente quebram. Se o cardápio é um PDF em seudominio.com/cardapio.pdf, enviar um PDF novo por cima com exatamente esse nome deixa funcionando todo quadrado impresso. Renomeie para cardapio-agosto.pdf e o cartão de balcão, o adesivo da vitrine e a tiragem da luva da semana passada morrem todos de uma vez. Bebidas sazonais, preços do leite de aveia e doces esgotados são mudanças de conteúdo. Não são códigos novos.",
+            "Uma cafeteria atualiza mais rápido do que um restaurante. Isso é um argumento a favor de uma página que você edita em cinco minutos, não de um QR code novo toda sexta-feira. O código é o endereço. A página é o cardápio."
+          ],
+          "callout": "Se você lembrar de uma coisa só: codifique um endereço que você controla e mude o que vive nesse endereço. Toda reimpressão que uma cafeteria já pagou foi causada por codificar algo temporário."
+        },
+        {
+          "h": "Onde cada código fica",
+          "p": [
+            "O posicionamento é função da distância de escaneamento, não de parede vazia. Um cliente no balcão segura o celular a 25–30 cm de um cartão em pé. Alguém na calçada está a 1,5–2 m da vitrine. Um copo na mão está ainda mais perto, mas a superfície é curva, então a área impressa precisa ser mais plana e um pouco maior do que o mesmo código em um cartão.",
+            "Coloque os códigos do cardápio e do WiFi juntos em um único cartão de balcão, identificados. Coloque a fidelidade no copo, onde ela sobrevive à visita. Mantenha o código de avaliação fora da porta — na porta a bebida ainda não aconteceu."
+          ],
+          "table": {
+            "head": [
+              "Posicionamento",
+              "Para que serve",
+              "Distância de escaneamento",
+              "Tamanho mínimo de impressão"
+            ],
+            "rows": [
+              [
+                "Cartão de balcão",
+                "Cardápio + WiFi para clientes, na fila",
+                "25–30 cm",
+                "2,5 cm (1 pol); 3–4 cm é mais seguro"
+              ],
+              [
+                "Adesivo de vitrine ou porta",
+                "Prévia do cardápio para quem passa",
+                "1,5–2 m",
+                "15–20 cm"
+              ],
+              [
+                "Luva do copo, área plana impressa",
+                "Fidelidade, repetir o pedido ou Instagram",
+                "20–30 cm",
+                "3 cm; o copo é curvo, então vá maior do que em um cartão"
+              ],
+              [
+                "Parede do copo (impressão direta)",
+                "Fidelidade ou avaliação, depois da retirada",
+                "20–30 cm",
+                "3 cm na face menos curva"
+              ],
+              [
+                "Comprovante ou adesivo da sacola",
+                "Avaliação no Google, depois da bebida",
+                "25–30 cm",
+                "2–2,5 cm"
+              ],
+              [
+                "Cavalete na calçada",
+                "Cardápio, a alguns passos de distância",
+                "1–1,5 m",
+                "10–15 cm"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Tamanho de impressão, zona de silêncio e durabilidade",
+          "p": [
+            "Trate 2,5 cm como o piso para qualquer coisa que o cliente segure, e 3 cm para qualquer coisa no copo. Abaixo de mais ou menos 2 cm as câmeras de celulares antigos começam a falhar, e a iluminação de cafeteria — luminárias pendentes, reflexo da vitrine, uma mesa no canto escuro — piora isso. Não existe penalidade de escaneamento por um código ser grande demais.",
+            "Todo código precisa de uma zona de silêncio de quatro módulos de espaço livre nos quatro lados. Em um código de 3 cm isso equivale a mais ou menos 4–5 mm de margem vazia. Luvas e impressões no copo são onde isso é cortado: um logo em volta ou um nome de sabor invadindo o quadrado escaneia no estúdio e falha na fila. Mantenha a margem em branco.",
+            "Copos são uma superfície diferente de cartões. Um copo de papel é curvo, então um código impresso ao redor da parede distorce os módulos. Imprima na luva se puder, em uma área plana, ou na face menos curva e um pouco maior. Não imprima um código de 2,5 cm em uma parede fina e espere que ele se comporte como um cartão de balcão.",
+            "Plastifique os cartões de balcão em fosco, não em brilho. O brilho devolve a luz das luminárias pendentes para a câmera. Papel-cartão sem revestimento absorve espresso e o canto manchado perde dados. Correção de erros Q (cerca de 25% de recuperação) ou H (cerca de 30%) compra tolerância para o desgaste e para um logo no centro; se houver logo, Q ou H não é opcional. Envie SVG para a gráfica em vez de PNG sempre que eles aceitarem — o vetor continua nítido no adesivo da vitrine, onde um PNG ampliado vira bordas cinza e moles."
+          ]
+        },
+        {
+          "h": "WiFi para clientes, do jeito certo",
+          "p": [
+            "Um QR code de WiFi armazena o nome da rede e a senha como texto simples no padrão. Qualquer pessoa com um aplicativo de decodificação consegue lê-lo. Imprima-o apenas para uma rede de visitantes isolada do caixa, do escritório e dos dispositivos da equipe. Feita essa ressalva, é o código de maior valor em uma cafeteria: os clientes se conectam sem perguntar, e os baristas param de recitar uma senha quarenta vezes por turno.",
+            "Trocar a senha de visitantes significa reimprimir o código. A maioria das cafeterias escolhe uma senha de visitantes estável, muda um par de vezes por ano e imprime um lote novo de cartões de balcão na mesma ocasião. O texto mais longo sobre hospitalidade — SSIDs ocultos, portais cativos, WPA2 versus WPA3 — está no guia de WiFi para clientes em cafés e hotéis. Use-o quando a configuração da rede for a parte difícil; esta página é sobre onde o quadrado fica ao lado do cardápio."
+          ],
+          "callout": "Trate um código de WiFi impresso exatamente como você trataria a senha escrita numa lousa — porque é isso que ele é. Apenas rede de visitantes."
+        },
+        {
+          "h": "Fidelidade sem aplicativo",
+          "p": [
+            "O copo é a única superfície que sai com o cliente, e por isso a fidelidade pertence a ele e não ao balcão. Aponte o código para uma página que você controla: uma página simples de cartão de carimbos, um link para repetir o pedido, ou um formulário de cadastro que não exija instalar um aplicativo antes de o café esfriar. Um desvio pela loja de aplicativos na porta de uma retirada de 90 segundos é o jeito de esses códigos não serem escaneados.",
+            "Se você não tiver fidelidade, o mesmo quadrado pode abrir o seu Instagram ou uma página de link na bio. Um único destino. Uma luva é pequena demais para uma fileira de ícones de redes sociais. O Instagram é a escolha usual das cafeterias porque a visita é visual; um segundo código para uma segunda rede quase nunca vale a tinta.",
+            "A mesma regra do endereço se aplica. Se o programa de fidelidade mudar, edite a página. Não imprima uma tiragem nova de luvas porque o nome da campanha mudou. E não codifique uma URL de fidelidade de terceiros que você não consegue manter — quando aquele fornecedor fechar ou colocar a página atrás de um paywall, cada copo em circulação vira um 404."
+          ]
+        },
+        {
+          "h": "Avaliações: peça na luva ou no comprovante, não na porta",
+          "p": [
+            "Um código de avaliação funciona ou fracassa pelo momento. Na porta o cliente ainda não tomou a bebida. Na luva ou no comprovante, quando o flat white está na mão ou a sacola está saindo, o pedido é curto e o celular já está na mão. Esse é o único momento em que ele pertence.",
+            "O código abre o seu Perfil da Empresa no Google público. Ele não envia uma avaliação, não sabe quem escaneou e não filtra nada — só poupa alguém de digitar o seu nome no Google. Rotule em uma linha: Gostou? Deixe sua avaliação. Não ofereça um doce grátis em troca; o Google proíbe a filtragem de avaliações e as avaliações incentivadas, e os perfis realmente são penalizados por isso."
+          ]
+        },
+        {
+          "h": "Teste do balcão antes de imprimir a tiragem",
+          "p": [
+            "Teste a prova impressa, não o arquivo na sua tela. Um código que escaneia a partir de um laptop pode falhar em uma luva curva sob a vitrine às 8h, e você só descobre depois que mil copos já foram para o lixo.",
+            "Fique onde o cliente fica — na fila, em uma mesa, na calçada do lado de fora da vitrine. Use a iluminação em que você realmente atende, inclusive o ofuscamento da manhã. Segure o celular como um cliente seguraria, em ângulo, não de frente como no estúdio.",
+            "Use dois celulares: um modelo atual e um com pelo menos três anos. Câmeras novas perdoam códigos que as antigas não perdoam. Se o celular antigo hesitar por mais de um ou dois segundos, imprima maior ou tire o logo, e teste de novo. Abra o destino nos dados móveis com o WiFi desligado e confirme que não é uma tela de login nem um PDF que abre com zoom ilegível.",
+            "Mantenha um cardápio impresso no balcão e ofereça sem que peçam. Alguns clientes não têm smartphone, estão sem dados, ficaram com a bateria descarregada ou têm baixa visão. Um QR code é a opção conveniente, nunca a única — e cardápios exclusivamente digitais já foram contestados sob regras de acessibilidade nos EUA, na União Europeia e no Reino Unido. Uma dúzia de cardápios de papel atrás do caixa é a resposta barata."
+          ],
+          "list": [
+            "Escaneie da fila e de uma mesa, na distância real, com a iluminação do serviço.",
+            "Teste um celular novo e um celular com pelo menos três anos de uso.",
+            "Teste a luva ou o copo em uma curva de verdade, não em uma impressão plana.",
+            "Abra o destino nos dados móveis, com o WiFi desligado.",
+            "Mantenha um cardápio impresso disponível para que escanear seja opcional."
+          ]
+        },
+        {
+          "h": "O que um código estático não consegue fazer",
+          "p": [
+            "Um QR code estático tem o destino codificado no padrão, então não precisa de servidor e nunca expira. Ele também não pode ser editado depois que você baixa, e não consegue contar escaneamentos. Não existe painel, porque nada está reportando de volta — nem para nós, nem para você.",
+            "Nenhum dos dois limites atrapalha se você configurar como descrito acima. A editabilidade se resolve apontando para um endereço que você controla. As contagens de escaneamento, se você quiser tê-las, vêm da análise de dados da página que o código abre — a página do seu cardápio já sabe quantas visitas de celular recebeu.",
+            "O que você ganha em troca é um código sem nenhuma assinatura por trás. Um código dinâmico passa pelo serviço de redirecionamento de terceiros, então o quadrado na sua vitrine para de funcionar se aquela empresa fechar, aumentar o preço ou encerrar o seu período de teste. Um código estático não tem essa dependência. Faça o código do cardápio na ferramenta de cardápio; é grátis, sem conta e sem marca d'água."
+          ]
+        }
+      ]
     }
   }
 }

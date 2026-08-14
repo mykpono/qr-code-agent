@@ -195,9 +195,12 @@ Rules that matter:
 
 ## Phase 4 — remaining content
 
-### 14 taxonomy pages deliberately not built
+### 14 taxonomy pages deliberately not built — **D-023, do not start**
 
-SEO-BRIEF §11 marks these delay/demote. Build only with a reason:
+SEO-BRIEF §11 marks these delay/demote. **D-023 (2026-08-14) forbids building them** until the
+Week-9 GSC gate shows English URLs indexing and ranking. Highest leftover is
+`/google-maps-qr-code` at 110 MSV; each new page now costs six locale bundles. Learn guides for
+a vertical may ship without the matching ICP hub.
 
 ```
 /svg-qr-code-generator      /colored-qr-code-generator   /email-qr-code

@@ -1,6 +1,6 @@
 # Content Brief — "Why [Vertical] Should Use QR Codes" (Learn article template)
 
-Status: **ready to write** · Owner: content · Created 2026-07-21
+Status: **coffee shop in progress** · Owner: content · Created 2026-07-21 · Updated 2026-08-14
 Archetype: `article` (Learn hub) · Section-order and JSON shape mirror `/learn/restaurant-qr-code-guide`.
 
 ---
@@ -39,10 +39,12 @@ query.
   `pages.json`, not templates.
 - Add the card to the `/learn` hub grid (category `By industry`) so it is linked — the hub
   must have no orphaned or "coming soon" entries (BACKLOG P1 convention).
-- **Localization gate (CLAUDE.md rule 9 / D-007):** production is EN-only today, so a new
-  EN article is fine. But once DE/ES (or any locale) merge, this article must be added to
-  **every** live locale bundle in the same change, or it publishes English under the locale
-  prefix with false hreflang. Do not ship a partial bundle.
+- **Localization gate (CLAUDE.md rule 9 / D-007):** live locales are **en, de, es, id, pt-br,
+  zh-tw**. A new EN article must be added to **every** live bundle in the same change, or it
+  publishes English under the locale prefix with false hreflang. Do not ship a partial bundle.
+- **No new ICP hub (D-023):** do not build `/qr-codes-for-coffee-shops` (or the other leftover
+  industry URLs) to pair with this guide. Link the guide to existing type pages. Revisit hubs
+  only after the Week-9 GSC gate.
 
 ---
 
@@ -232,11 +234,11 @@ table?}` prose at the depth of the restaurant guide before shipping.)
 
 ## 9. Acceptance checklist
 
-- [ ] `primary` keyword validated in Semrush (US); `msv`/`kd` filled or consciously left null.
-- [ ] 1,300–1,800 words, 9 sections + 5-item FAQ, all in `pages.json`.
-- [ ] Unique title ≤60, meta ≤155, canonical + hreflang correct, schema graph emits Article+FAQPage.
-- [ ] `related[]` and inline links point only to existing pages (verified against `pages.json`).
-- [ ] `/learn` hub card added, `By industry` category, no orphan/"coming soon".
-- [ ] No duplication of the restaurant guide's query; no cannibalization of the ICP hub.
-- [ ] `npm run verify` clean; article renders, links resolve.
-- [ ] If any locale is live at ship time: added to every live bundle (rule 9) — no partial bundle.
+- [x] `primary` keyword validated in Semrush (US); `msv`/`kd` filled or consciously left null.
+- [x] 1,300–1,800 words, 9 sections + 5-item FAQ, all in `pages.json`.
+- [x] Unique title ≤60, meta ≤155, canonical + hreflang correct, schema graph emits Article+FAQPage.
+- [x] `related[]` and inline links point only to existing pages (verified against `pages.json`).
+- [x] `/learn` hub card added, `By industry` category, no orphan/"coming soon".
+- [x] No duplication of the restaurant guide's query; no cannibalization of the ICP hub.
+- [x] `npm run verify` clean; article renders, links resolve.
+- [x] If any locale is live at ship time: added to every live bundle (rule 9) — no partial bundle.

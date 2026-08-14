@@ -2427,6 +2427,12 @@
       ],
       "articles": [
         {
+          "cat": "Menurut industri",
+          "title": "Cara memakai kode QR di kedai kopi",
+          "text": "Menu, WiFi tamu, dan loyalitas — di mana masing-masing kode di meja kasir, gelas, dan jendela.",
+          "meta": "8 menit baca"
+        },
+        {
           "cat": "Dasar",
           "title": "Kode QR vs barcode: perbedaan sebenarnya",
           "text": "Penunjuk versus muatan data — plus apa yang diubah GS1 Sunrise 2027 untuk kemasan.",
@@ -4303,16 +4309,37 @@
       "howto": {
         "title": "Cara membuat QR code SVG",
         "steps": [
-          {"name": "Masukkan konten Anda", "text": "Tempel URL, teks, atau detail WiFi yang ingin dikodekan."},
-          {"name": "Beri gaya", "text": "Pilih bentuk titik, pola sudut, warna, dan opsional tambahkan logo di tengah."},
-          {"name": "Unduh SVG", "text": "Beralih ke tab SVG dan unduh. File ini adalah vektor asli, siap cetak dalam ukuran berapa pun."}
+          {
+            "name": "Masukkan konten Anda",
+            "text": "Tempel URL, teks, atau detail WiFi yang ingin dikodekan."
+          },
+          {
+            "name": "Beri gaya",
+            "text": "Pilih bentuk titik, pola sudut, warna, dan opsional tambahkan logo di tengah."
+          },
+          {
+            "name": "Unduh SVG",
+            "text": "Beralih ke tab SVG dan unduh. File ini adalah vektor asli, siap cetak dalam ukuran berapa pun."
+          }
         ]
       },
       "benefits": [
-        {"h": "Resolusi tak terbatas", "t": "SVG bisa diskalakan ke ukuran berapa pun tanpa buram — billboard, spanduk, kartu nama, atau stiker."},
-        {"h": "Path vektor asli", "t": "Setiap titik dan pola sudut adalah path nyata, bukan bitmap raster di dalam pembungkus SVG."},
-        {"h": "Siap untuk alur cetak", "t": "Masukkan langsung ke Illustrator, InDesign, Figma atau alat vektor apa pun. Tanpa langkah konversi."},
-        {"h": "Logo termasuk", "t": "Logo tengah Anda tertanam dalam file SVG sehingga seluruh kode berjalan sebagai satu aset."}
+        {
+          "h": "Resolusi tak terbatas",
+          "t": "SVG bisa diskalakan ke ukuran berapa pun tanpa buram — billboard, spanduk, kartu nama, atau stiker."
+        },
+        {
+          "h": "Path vektor asli",
+          "t": "Setiap titik dan pola sudut adalah path nyata, bukan bitmap raster di dalam pembungkus SVG."
+        },
+        {
+          "h": "Siap untuk alur cetak",
+          "t": "Masukkan langsung ke Illustrator, InDesign, Figma atau alat vektor apa pun. Tanpa langkah konversi."
+        },
+        {
+          "h": "Logo termasuk",
+          "t": "Logo tengah Anda tertanam dalam file SVG sehingga seluruh kode berjalan sebagai satu aset."
+        }
       ],
       "tips": [
         "Gunakan SVG untuk semua yang dicetak — PNG menjadi berpiksel saat diperbesar melampaui resolusi ekspornya",
@@ -4322,12 +4349,30 @@
         "Jika vendor cetak membutuhkan PDF, buka SVG di Illustrator atau Inkscape dan ekspor — kualitas tanpa kehilangan"
       ],
       "faq": [
-        {"q": "Apakah unduhan SVG gratis?", "a": "Ya. Ekspor PNG dan SVG gratis tanpa akun, tanpa watermark, dan tanpa batas ukuran pada file vektor."},
-        {"q": "Apa itu QR code SVG?", "a": "QR code yang disimpan sebagai grafik vektor. Berbeda dari PNG, ia menggunakan bentuk matematis alih-alih piksel, sehingga tercetak tajam pada skala berapa pun."},
-        {"q": "Bisakah saya menambahkan logo ke QR code SVG?", "a": "Ya. Unggah logo PNG dan akan tertanam di tengah file SVG. Gunakan koreksi error Q atau H agar tetap bisa dipindai."},
-        {"q": "Kapan sebaiknya menggunakan SVG daripada PNG?", "a": "Gunakan SVG untuk semua cetakan — signage, kemasan, kartu nama, poster. PNG untuk layar, media sosial, dan aplikasi pesan."},
-        {"q": "Bisakah saya mengedit SVG setelah mengunduhnya?", "a": "Ya. Buka di editor vektor apa pun — Illustrator, Figma, Inkscape — dan sesuaikan warna, skala, atau artwork di sekitarnya."},
-        {"q": "Apakah file SVG berfungsi di software cetak?", "a": "Ya. SVG dibuka secara native di Illustrator, InDesign, Figma, Affinity Designer, dan Inkscape. Untuk alur kerja PDF, ekspor dari salah satu program ini."}
+        {
+          "q": "Apakah unduhan SVG gratis?",
+          "a": "Ya. Ekspor PNG dan SVG gratis tanpa akun, tanpa watermark, dan tanpa batas ukuran pada file vektor."
+        },
+        {
+          "q": "Apa itu QR code SVG?",
+          "a": "QR code yang disimpan sebagai grafik vektor. Berbeda dari PNG, ia menggunakan bentuk matematis alih-alih piksel, sehingga tercetak tajam pada skala berapa pun."
+        },
+        {
+          "q": "Bisakah saya menambahkan logo ke QR code SVG?",
+          "a": "Ya. Unggah logo PNG dan akan tertanam di tengah file SVG. Gunakan koreksi error Q atau H agar tetap bisa dipindai."
+        },
+        {
+          "q": "Kapan sebaiknya menggunakan SVG daripada PNG?",
+          "a": "Gunakan SVG untuk semua cetakan — signage, kemasan, kartu nama, poster. PNG untuk layar, media sosial, dan aplikasi pesan."
+        },
+        {
+          "q": "Bisakah saya mengedit SVG setelah mengunduhnya?",
+          "a": "Ya. Buka di editor vektor apa pun — Illustrator, Figma, Inkscape — dan sesuaikan warna, skala, atau artwork di sekitarnya."
+        },
+        {
+          "q": "Apakah file SVG berfungsi di software cetak?",
+          "a": "Ya. SVG dibuka secara native di Illustrator, InDesign, Figma, Affinity Designer, dan Inkscape. Untuk alur kerja PDF, ekspor dari salah satu program ini."
+        }
       ]
     },
     "colored-qr-code-generator": {
@@ -4339,17 +4384,41 @@
       "howto": {
         "title": "Cara membuat QR code berwarna",
         "steps": [
-          {"name": "Masukkan konten Anda", "text": "Tempel URL atau teks yang ingin dibuka oleh kode."},
-          {"name": "Atur warna Anda", "text": "Buka bagian Warna dan pilih warna depan (titik) dan latar belakang. Jaga agar depan lebih gelap."},
-          {"name": "Periksa peringatan kontras", "text": "Pratinjau menampilkan peringatan jika kontras terlalu rendah. Sesuaikan sampai tertulis bisa dipindai."},
-          {"name": "Unduh", "text": "Ekspor PNG untuk layar atau SVG untuk cetak. Keduanya membawa warna pilihan Anda."}
+          {
+            "name": "Masukkan konten Anda",
+            "text": "Tempel URL atau teks yang ingin dibuka oleh kode."
+          },
+          {
+            "name": "Atur warna Anda",
+            "text": "Buka bagian Warna dan pilih warna depan (titik) dan latar belakang. Jaga agar depan lebih gelap."
+          },
+          {
+            "name": "Periksa peringatan kontras",
+            "text": "Pratinjau menampilkan peringatan jika kontras terlalu rendah. Sesuaikan sampai tertulis bisa dipindai."
+          },
+          {
+            "name": "Unduh",
+            "text": "Ekspor PNG untuk layar atau SVG untuk cetak. Keduanya membawa warna pilihan Anda."
+          }
         ]
       },
       "benefits": [
-        {"h": "Warna apa pun yang Anda mau", "t": "Tetapkan nilai hex tepat untuk titik, latar belakang, dan bingkai — cocokkan palet merek Anda dengan presisi."},
-        {"h": "Pemeriksaan kontras real-time", "t": "Pratinjau memperingatkan saat kontras terlalu rendah untuk dipindai, jadi Anda tak pernah mencetak kode yang gagal."},
-        {"h": "Titik bergaya juga", "t": "Gabungkan warna dengan bentuk titik — bintang, berlian, lingkaran — untuk kode yang terlihat disengaja."},
-        {"h": "Tanpa watermark", "t": "Setiap ekspor bersih. Warna Anda, logo Anda, tidak ada yang lain."}
+        {
+          "h": "Warna apa pun yang Anda mau",
+          "t": "Tetapkan nilai hex tepat untuk titik, latar belakang, dan bingkai — cocokkan palet merek Anda dengan presisi."
+        },
+        {
+          "h": "Pemeriksaan kontras real-time",
+          "t": "Pratinjau memperingatkan saat kontras terlalu rendah untuk dipindai, jadi Anda tak pernah mencetak kode yang gagal."
+        },
+        {
+          "h": "Titik bergaya juga",
+          "t": "Gabungkan warna dengan bentuk titik — bintang, berlian, lingkaran — untuk kode yang terlihat disengaja."
+        },
+        {
+          "h": "Tanpa watermark",
+          "t": "Setiap ekspor bersih. Warna Anda, logo Anda, tidak ada yang lain."
+        }
       ],
       "tips": [
         "Jaga bagian depan lebih gelap dari latar belakang — pemindai mengandalkan arah kontras ini",
@@ -4359,12 +4428,30 @@
         "Cetak kode uji pada ukuran akhir dan pindai dengan ponsel lama di pencahayaan campuran sebelum memesan cetakan penuh"
       ],
       "faq": [
-        {"q": "Apakah QR code berwarna masih bisa dipindai?", "a": "Ya, selama bagian depan (titik) lebih gelap dari latar belakang. Pemindai membaca kontras, bukan warna tertentu. Generator memperingatkan jika kontras terlalu rendah."},
-        {"q": "Warna apa yang paling baik?", "a": "Depan gelap di atas latar terang paling andal. Biru tua, ungu, hijau tua, atau hitam di atas putih atau krem memindai dengan sempurna. Hindari depan kuning atau pastel."},
-        {"q": "Bisakah saya menggunakan warna merek saya?", "a": "Ya. Masukkan kode hex tepat untuk depan, latar belakang, dan bingkai. Pemeriksa kontras memberi tahu apakah bisa dipindai sebelum cetak."},
-        {"q": "Apakah QR code berwarna gratis?", "a": "Ya. Pemilihan warna, gaya titik, dan kedua format ekspor PNG/SVG gratis, tanpa akun dan tanpa watermark."},
-        {"q": "Bisakah saya menggabungkan warna dengan logo?", "a": "Ya. Tambahkan logo dan warna kustom bersama. Gunakan koreksi error Q atau H agar kode memindai dengan andal dengan keduanya."},
-        {"q": "Apakah saya perlu meningkatkan koreksi error untuk kode berwarna?", "a": "Tidak selalu untuk perubahan warna dasar. Tapi jika latar berwarna dekat dengan depan, naik ke Q memberi margin lebih. Dengan logo, selalu gunakan Q atau H."}
+        {
+          "q": "Apakah QR code berwarna masih bisa dipindai?",
+          "a": "Ya, selama bagian depan (titik) lebih gelap dari latar belakang. Pemindai membaca kontras, bukan warna tertentu. Generator memperingatkan jika kontras terlalu rendah."
+        },
+        {
+          "q": "Warna apa yang paling baik?",
+          "a": "Depan gelap di atas latar terang paling andal. Biru tua, ungu, hijau tua, atau hitam di atas putih atau krem memindai dengan sempurna. Hindari depan kuning atau pastel."
+        },
+        {
+          "q": "Bisakah saya menggunakan warna merek saya?",
+          "a": "Ya. Masukkan kode hex tepat untuk depan, latar belakang, dan bingkai. Pemeriksa kontras memberi tahu apakah bisa dipindai sebelum cetak."
+        },
+        {
+          "q": "Apakah QR code berwarna gratis?",
+          "a": "Ya. Pemilihan warna, gaya titik, dan kedua format ekspor PNG/SVG gratis, tanpa akun dan tanpa watermark."
+        },
+        {
+          "q": "Bisakah saya menggabungkan warna dengan logo?",
+          "a": "Ya. Tambahkan logo dan warna kustom bersama. Gunakan koreksi error Q atau H agar kode memindai dengan andal dengan keduanya."
+        },
+        {
+          "q": "Apakah saya perlu meningkatkan koreksi error untuk kode berwarna?",
+          "a": "Tidak selalu untuk perubahan warna dasar. Tapi jika latar berwarna dekat dengan depan, naik ke Q memberi margin lebih. Dengan logo, selalu gunakan Q atau H."
+        }
       ]
     },
     "app-download-qr-code": {
@@ -4697,6 +4784,171 @@
           }
         ]
       }
+    },
+    "learn/coffee-shop-qr-code-guide": {
+      "title": "Cara Memakai Kode QR di Kedai Kopi",
+      "meta": "Tiga kode QR yang benar-benar dibutuhkan kafe — menu, WiFi, dan loyalitas — di mana menaruhnya di kasir atau gelas, dan cara menjaganya tetap terpindai.",
+      "h1": "Cara memakai kode QR di kedai kopi",
+      "subhead": "Tiga kode, meja kasir, dan gelas kertas: di mana masing-masing ditaruh dan detail cetak yang menentukan apakah pelanggan memindai sebelum kopinya siap.",
+      "cat": "Berdasarkan industri",
+      "updated": "Agustus 2026",
+      "reading": "8 menit baca",
+      "faq": [
+        {
+          "q": "Berapa banyak kode QR yang dibutuhkan kedai kopi?",
+          "a": "Dua atau tiga: menu dan WiFi tamu selalu; loyalitas atau kode ulasan jika Anda menjalankannya. Taruh menu dan WiFi di kartu meja kasir, loyalitas di gelas, dan ulasan di selongsong atau struk."
+        },
+        {
+          "q": "Berapa ukuran kode QR yang muat di gelas kopi atau selongsongnya?",
+          "a": "2,5 cm adalah batas bawah; gelas melengkung, jadi 3 cm pada area cetak datar lebih andal terpindai. Jaga zona kosong empat modul dan jangan membungkus pola mengelilingi dinding gelas."
+        },
+        {
+          "q": "Bisakah saya mengubah menu tanpa mencetak ulang gelasnya?",
+          "a": "Bisa, jika kode mengarah ke alamat yang Anda kendalikan. Ubah halamannya atau ganti PDF di URL yang sama, dan setiap selongsong tercetak tetap berfungsi."
+        },
+        {
+          "q": "Amankah kode QR WiFi untuk sebuah kafe?",
+          "a": "Pakai hanya untuk jaringan tamu. Kata sandi tersimpan sebagai teks yang bisa dibaca di dalam pola, jadi siapa pun yang memotret kodenya bisa membacanya."
+        },
+        {
+          "q": "Apakah kode QR di gelas kedaluwarsa?",
+          "a": "Kode statis tidak pernah kedaluwarsa dan tidak punya langganan. Kode itu berfungsi selama halaman yang ditujunya masih ada di alamat yang sama."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Tiga kode yang layak dimiliki",
+          "p": [
+            "Kedai kopi butuh dua kode pada hari pertama dan yang ketiga jika Anda menjalankan halaman loyalitas atau pesan ulang. Kode menu untuk antrean dan jendela. Kode WiFi tamu untuk orang yang duduk. Loyalitas — atau tautan pesan ulang yang sederhana — tinggal di gelas, tempat ia ikut pergi bersama pelanggan. Kode ulasan Google bersifat opsional dan tempatnya di selongsong atau struk, jangan pernah di pintu.",
+            "Itu rangkaian yang lebih ketat dibanding restoran lengkap, dan sebaiknya tetap ketat. Meja kasir sudah menampung mesin kasir, etalase pastry, toples tip, dan hutan stiker. Kode tambahan bersaing satu sama lain dan dengan minumannya. Jika pelanggan tidak bisa membedakan kotak mana yang harus dipindai sebelum barista memanggil namanya, tidak satu pun akan dipindai.",
+            "Cetak ketiganya dengan warna yang sama dan gaya titik yang sama agar terlihat sebagai bagian dari kedai, bukan tiga aplikasi berbeda. Label di bawah masing-masing kode mengerjakan apa yang tidak bisa dikerjakan pola: tulis Menu, WiFi Tamu, atau Kartu stempel dengan huruf cukup besar untuk dibaca dari antrean."
+          ],
+          "list": [
+            "Menu — kartu meja kasir, jendela, sisi etalase pastry, tas bawa pulang.",
+            "WiFi tamu — kartu meja kasir yang sama, penyangga kecil di setiap meja, bungkus mesin kasir.",
+            "Loyalitas atau pesan ulang — selongsong gelas atau dinding gelas; Instagram jika Anda tidak menjalankan kartu.",
+            "Ulasan Google — selongsong, struk, atau tas. Jangan pernah di pintu masuk."
+          ]
+        },
+        {
+          "h": "Arahkan kode menu ke tautan yang Anda kendalikan",
+          "p": [
+            "Kode QR statis menanamkan tujuannya ke dalam kotak tercetak. Anda tidak bisa mengeditnya nanti, dan itulah intinya — tidak ada langganan dan tidak ada yang kedaluwarsa — dan itu juga jebakannya. Kodekan alamat yang Anda miliki, biasanya yourdomain.com/menu, dan ubah halaman di baliknya setiap kali menu spesial berubah. Kodekan pratinjau Google Drive, tautan berbagi Dropbox, atau tautan Canva minggu ini, dan Anda akan mencetak ulang setiap gelas dan setiap kartu meja kasir saat URL itu mati.",
+            "Aturan nama berkas adalah yang justru dilanggar kafe. Jika menunya berupa PDF di yourdomain.com/menu.pdf, mengunggah PDF baru menimpa nama yang persis sama membuat setiap kotak tercetak tetap berfungsi. Ganti namanya menjadi menu-august.pdf dan kartu meja kasir, stiker jendela, dan seluruh cetakan selongsong minggu lalu mati sekaligus. Minuman musiman, harga susu oat, dan pastry yang habis adalah perubahan konten. Itu bukan kode baru.",
+            "Kedai kopi memperbarui lebih cepat daripada restoran. Itu alasan untuk memakai halaman web yang Anda edit dalam lima menit, bukan kode QR baru setiap Jumat. Kodenya adalah alamatnya. Halaman itulah menunya."
+          ],
+          "callout": "Kalau hanya satu hal yang Anda ingat: kodekan alamat yang Anda kendalikan, dan ubah apa yang tinggal di alamat itu. Setiap cetak ulang yang pernah dibayar sebuah kafe disebabkan oleh mengodekan sesuatu yang sementara."
+        },
+        {
+          "h": "Di mana tempat setiap kode",
+          "p": [
+            "Penempatan adalah fungsi jarak pindai, bukan ruang dinding yang kosong. Pelanggan di meja kasir memegang ponsel 25–30 cm dari kartu berdiri. Seseorang di trotoar berjarak 1,5–2 m dari jendela. Gelas di tangan lebih dekat lagi, tetapi permukaannya melengkung, jadi area cetaknya harus lebih datar dan sedikit lebih besar daripada kode yang sama di kartu.",
+            "Letakkan kode menu dan WiFi bersama di satu kartu meja kasir, dengan label. Taruh loyalitas di gelas, tempat ia bertahan setelah kunjungan. Jauhkan kode ulasan dari pintu — di pintu minumannya belum terjadi."
+          ],
+          "table": {
+            "head": [
+              "Penempatan",
+              "Untuk apa",
+              "Jarak pindai",
+              "Ukuran cetak minimum"
+            ],
+            "rows": [
+              [
+                "Kartu meja kasir",
+                "Menu + WiFi tamu, di antrean",
+                "25–30 cm",
+                "2,5 cm (1 in); 3–4 cm lebih aman"
+              ],
+              [
+                "Stiker jendela atau pintu",
+                "Pratinjau menu untuk orang yang lewat",
+                "1,5–2 m",
+                "15–20 cm"
+              ],
+              [
+                "Selongsong gelas, area cetak datar",
+                "Loyalitas, pesan ulang, atau Instagram",
+                "20–30 cm",
+                "3 cm; gelas melengkung, jadi lebih besar dari kartu"
+              ],
+              [
+                "Dinding gelas (cetak langsung)",
+                "Loyalitas atau ulasan, setelah pengambilan",
+                "20–30 cm",
+                "3 cm di sisi yang paling sedikit melengkung"
+              ],
+              [
+                "Stiker struk atau tas",
+                "Ulasan Google, setelah minumannya",
+                "25–30 cm",
+                "2–2,5 cm"
+              ],
+              [
+                "Papan A di trotoar",
+                "Menu, dari beberapa langkah jauhnya",
+                "1–1,5 m",
+                "10–15 cm"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Ukuran cetak, zona kosong, dan daya tahan",
+          "p": [
+            "Anggap 2,5 cm sebagai batas bawah untuk apa pun yang dipegang pelanggan, dan 3 cm untuk apa pun di gelas. Di bawah sekitar 2 cm kamera ponsel lama mulai gagal, dan pencahayaan kafe — lampu gantung, silau jendela, meja sudut yang gelap — membuatnya lebih buruk. Tidak ada kerugian pemindaian karena kode terlalu besar.",
+            "Setiap kode butuh zona kosong selebar empat modul di keempat sisinya. Pada kode 3 cm itu kira-kira 4–5 mm margin kosong. Selongsong dan cetakan gelas adalah tempat ini sering terpangkas: bungkus logo atau nama rasa yang masuk ke dalam kotak akan terpindai di studio dan gagal di antrean. Biarkan margin itu kosong.",
+            "Gelas adalah permukaan yang berbeda dari kartu. Gelas kertas melengkung, jadi kode yang dicetak mengelilingi dindingnya mendistorsi modul. Cetak di selongsong jika bisa, di area datar, atau di sisi yang paling sedikit melengkung dan sedikit lebih besar. Jangan mencetak kode 2,5 cm di dinding tipis dan mengharapkannya berperilaku seperti kartu meja kasir.",
+            "Laminasi kartu meja kasir dengan doff, bukan glossy. Glossy memantulkan lampu gantung kembali ke kamera. Karton tanpa lapisan menyerap espresso dan sudut bernoda kehilangan data. Koreksi kesalahan Q (pemulihan sekitar 25%) atau H (sekitar 30%) memberi toleransi terhadap keausan dan logo di tengah; jika ada logo, Q atau H bukan pilihan opsional. Kirim SVG ke percetakan alih-alih PNG kapan pun mereka menerimanya — vektor tetap tajam pada stiker jendela, di mana PNG yang diperbesar berubah menjadi tepi abu-abu lembut."
+          ]
+        },
+        {
+          "h": "WiFi tamu, dilakukan dengan benar",
+          "p": [
+            "Kode QR WiFi menyimpan nama jaringan dan kata sandi sebagai teks biasa di dalam pola. Siapa pun dengan aplikasi pendekode bisa membacanya. Cetak hanya untuk jaringan tamu yang terpisah dari mesin kasir, kantor belakang, dan perangkat staf. Terlepas dari peringatan itu, inilah kode paling bernilai di sebuah kafe: tamu terhubung tanpa bertanya, dan barista berhenti menyebutkan kata sandi empat puluh kali per giliran kerja.",
+            "Mengganti kata sandi tamu berarti mencetak ulang kodenya. Kebanyakan kedai memilih kata sandi tamu yang stabil, menggantinya dua kali setahun, dan mencetak batch kartu meja kasir baru pada saat yang sama. Uraian yang lebih panjang — SSID tersembunyi, captive portal, WPA2 versus WPA3 — ada di panduan WiFi tamu untuk kafe dan hotel. Pakai itu ketika penyiapan jaringannya yang sulit; halaman ini tentang di mana kotak itu duduk di sebelah menu."
+          ],
+          "callout": "Perlakukan kode WiFi tercetak persis seperti Anda memperlakukan kata sandi yang ditulis di papan tulis — karena itulah adanya. Jaringan tamu saja."
+        },
+        {
+          "h": "Loyalitas tanpa aplikasi",
+          "p": [
+            "Gelas adalah satu-satunya permukaan yang ikut pergi bersama pelanggan, itulah sebabnya loyalitas tempatnya di sana dan bukan di meja kasir. Arahkan kode ke halaman yang Anda kendalikan: halaman kartu stempel sederhana, tautan pesan ulang, atau formulir daftar yang tidak menuntut pemasangan aplikasi sebelum kopinya dingin. Belokan ke toko aplikasi di ambang pengambilan 90 detik adalah cara kode-kode itu tidak pernah dipindai.",
+            "Jika Anda tidak menjalankan loyalitas, kotak yang sama bisa membuka Instagram Anda atau halaman tautan di bio. Satu tujuan. Selongsong terlalu kecil untuk deretan ikon sosial. Instagram adalah pilihan kafe yang biasa karena kunjungannya visual; kode kedua untuk jaringan kedua hampir tidak pernah sepadan dengan tintanya.",
+            "Aturan alamat yang sama berlaku. Jika program loyalitas berubah, edit halamannya. Jangan mencetak batch selongsong baru karena nama kampanye berubah. Dan jangan mengkodekan URL loyalitas pihak ketiga yang tidak bisa Anda jaga — ketika vendor itu tutup atau memasang paywall di halaman, setiap gelas yang beredar menjadi 404."
+          ]
+        },
+        {
+          "h": "Ulasan: minta di selongsong atau struk, bukan di pintu",
+          "p": [
+            "Kode ulasan berhasil atau gagal karena waktunya. Di pintu, pelanggan belum minum. Di selongsong atau struk, ketika flat white sudah di tangan atau tas sedang pergi, permintaannya singkat dan ponsel sudah dikeluarkan. Hanya di situlah tempatnya.",
+            "Kode itu membuka daftar Profil Bisnis Google publik Anda. Kode itu tidak mengirimkan ulasan, tidak tahu siapa yang memindainya, dan tidak bisa menyaring apa pun — ia membebaskan seseorang dari mengetik nama Anda di Google. Beri label dalam satu baris: Suka? Tinggalkan ulasan. Jangan menawarkan pastry gratis sebagai imbalan; Google melarang penyaringan ulasan dan ulasan berinsentif, dan daftar bisnis memang bisa terkena penalti karenanya."
+          ]
+        },
+        {
+          "h": "Uji dari meja kasir sebelum mencetak banyak",
+          "p": [
+            "Uji hasil cetak percobaan, bukan berkas di layar Anda. Kode yang terpindai dari laptop bisa gagal di selongsong melengkung di bawah jendela pukul 8 pagi, dan Anda baru mengetahuinya setelah seribu gelas sudah di tempat sampah.",
+            "Berdirilah di tempat pelanggan berdiri — di antrean, di meja, di trotoar di luar jendela. Pakai pencahayaan yang Anda pakai saat melayani, termasuk silau pagi. Pegang ponsel seperti pelanggan memegangnya, menyudut, bukan rata di studio.",
+            "Gunakan dua ponsel: satu model terbaru dan satu berusia minimal tiga tahun. Kamera baru memaafkan kode yang tidak terbaca kamera lama. Jika ponsel lama ragu lebih dari satu atau dua detik, cetak lebih besar atau lepas logonya, lalu uji lagi. Buka tujuannya memakai data seluler dengan WiFi dimatikan, dan pastikan itu bukan layar masuk atau PDF yang terbuka dengan huruf terlalu kecil untuk dibaca.",
+            "Simpan menu cetak di meja kasir dan tawarkan tanpa diminta. Sebagian pelanggan tidak punya ponsel pintar, tidak punya kuota data, baterainya habis, atau penglihatannya rendah. Kode QR adalah pilihan yang praktis, tidak pernah satu-satunya — dan menu yang hanya digital telah digugat berdasarkan aturan aksesibilitas di AS, Uni Eropa, dan Inggris. Selusin menu kertas di belakang mesin kasir adalah jawaban yang murah."
+          ],
+          "list": [
+            "Pindai dari antrean dan dari meja, pada jarak sungguhan, dengan pencahayaan saat melayani.",
+            "Uji satu ponsel baru dan satu ponsel berusia minimal tiga tahun.",
+            "Uji selongsong atau gelas pada lengkungan sungguhan, bukan hasil cetak datar.",
+            "Buka tujuannya memakai data seluler dengan WiFi dimatikan.",
+            "Sediakan menu kertas agar pemindaian bersifat opsional."
+          ]
+        },
+        {
+          "h": "Apa yang tidak bisa dilakukan kode statis",
+          "p": [
+            "Kode QR statis menyimpan tujuannya di dalam pola, jadi tidak butuh server dan tidak pernah kedaluwarsa. Kode itu juga tidak bisa diedit setelah Anda unduh, dan tidak bisa menghitung pemindaian. Tidak ada dasbor, karena tidak ada yang melapor balik — kepada kami maupun kepada Anda.",
+            "Kedua batasan itu tidak merugikan jika Anda menyiapkannya seperti di atas. Soal kemampuan diedit terselesaikan dengan mengarahkan ke alamat yang Anda kendalikan. Jumlah pemindaian, kalau Anda menginginkannya, datang dari analitik pada halaman yang dibuka kode — halaman menu Anda sudah tahu berapa banyak kunjungan seluler yang diterimanya.",
+            "Yang Anda dapatkan sebagai gantinya adalah kode tanpa langganan di belakangnya. Kode dinamis dialihkan lewat layanan pengalihan milik pihak ketiga, jadi kotak di jendela Anda berhenti berfungsi kalau perusahaan itu tutup, menaikkan harganya, atau mengakhiri masa coba Anda. Kode statis tidak punya ketergantungan semacam itu. Buat kode menu di alat menu; gratis, tanpa akun dan tanpa watermark."
+          ]
+        }
+      ]
     }
   }
 }
