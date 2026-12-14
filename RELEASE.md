@@ -267,7 +267,7 @@ Everything below was measured against the built output or the running app, not a
    file — a fresh project is cleaner than repairing it.
 2. **Set environment variables** (Production **and** Preview):
    ```
-   PUBLIC_STRIPE_SUPPORT_URL=https://buy.stripe.com/7sYfZid6e4A7bg670KdUY00
+   PUBLIC_STRIPE_SUPPORT_URL=https://buy.stripe.com/cNi9AU4zI3w31Fw2KudUY01
    PUBLIC_UMAMI_WEBSITE_ID=<from Umami>
    PUBLIC_GA4_MEASUREMENT_ID=<from GA4>
    ```
