@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "node scripts/gen-logo.mjs && astro build && node scripts/gen-sitemap.mjs",
     "preview": "astro preview",
-    "test": "node --test test/ src/lib/",
+    "test": "node --test \"test/**/*.test.mjs\" \"src/lib/**/*.test.js\"",
     "test:e2e": "playwright test",
     "verify": "npm test && npm run build && node scripts/check-build.mjs",
     "scan-sheet": "node scripts/scan-test-sheet.mjs",
@@ -22,8 +22,8 @@
     "examples": "node scripts/gen-examples.mjs"
   },
   "dependencies": {
-    "@astrojs/react": "^3.6.0",
-    "astro": "^4.16.0",
+    "@astrojs/react": "^7.1.11",
+    "astro": "^7.5.3",
     "qrcode-generator": "^1.4.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
