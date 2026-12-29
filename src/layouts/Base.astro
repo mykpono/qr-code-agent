@@ -3,6 +3,7 @@ import '../styles/styles.css';
 import '../styles/app.css';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { alternates, schemaGraph, SITE, urlFor } from '../lib/content.js';
 import Consent from '../components/Consent.astro';
 
@@ -27,7 +28,7 @@ const graph = schemaGraph(page, locale);
 // The suffix is the card's own content hash, so it changes if and only if the
 // PNG does. That makes every future reshoot self-busting and needs no bot.
 const ogHash = createHash('sha256')
-  .update(readFileSync(new URL('../../public/assets/og.png', import.meta.url)))
+  .update(readFileSync(join(process.cwd(), 'public/assets/og.png')))
   .digest('hex').slice(0, 8);
 const ogImg = `https://qrcodeagent.net/assets/og.png?v=${ogHash}`;
 const ogType = page.archetype === 'article' ? 'article' : 'website';
